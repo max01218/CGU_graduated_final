@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="../../../../layout/custom_preview.xml" value="0.33645833333333336" />
+        <entry key="app/src/main/res/drawable-v24/ic_launcher_foreground.xml" value="0.1835" />
+        <entry key="app/src/main/res/drawable/button1_bg.xml" value="0.1955" />
+        <entry key="app/src/main/res/drawable/google_btn_bg.xml" value="0.2115" />
+        <entry key="app/src/main/res/drawable/ic_launcher_background.xml" value="0.201" />
+        <entry key="app/src/main/res/drawable/img_bg.xml" value="0.2365" />
+        <entry key="app/src/main/res/drawable/login_bg.xml" value="0.2115" />
+        <entry key="app/src/main/res/drawable/main_page_button_bg.xml" value="0.2115" />
+        <entry key="app/src/main/res/drawable/read_button_bg.xml" value="0.2075" />
+        <entry key="app/src/main/res/drawable/register_page_button_bg.xml" value="0.2075" />
+        <entry key="app/src/main/res/drawable/return_bg.xml" value="0.1175" />
+        <entry key="app/src/main/res/drawable/start_bg.xml" value="0.2115" />
+        <entry key="app/src/main/res/drawable/upload_bg.xml" value="0.1835" />
+        <entry key="app/src/main/res/layout/activity_analysis_page.xml" value="0.335" />
+        <entry key="app/src/main/res/layout/activity_book.xml" value="0.32365570068359373" />
+        <entry key="app/src/main/res/layout/activity_book_content_page.xml" value="0.2652618408203125" />
+        <entry key="app/src/main/res/layout/activity_book_page.xml" value="0.1" />
+        <entry key="app/src/main/res/layout/activity_books_page.xml" value="0.2885306962954453" />
+        <entry key="app/src/main/res/layout/activity_login.xml" value="0.165" />
+        <entry key="app/src/main/res/layout/activity_loginpage.xml" value="0.3098958333333333" />
+        <entry key="app/src/main/res/layout/activity_main.xml" value="0.14387031408308004" />
+        <entry key="app/src/main/res/layout/activity_main_page.xml" value="0.3098958333333333" />
+        <entry key="app/src/main/res/layout/activity_opencv_camera.xml" value="0.19812091503267973" />
+        <entry key="app/src/main/res/layout/activity_read_button.xml" value="0.19812091503267973" />
+        <entry key="app/src/main/res/layout/activity_register_page.xml" value="0.3098958333333333" />
+        <entry key="app/src/main/res/layout/activity_upload_page.xml" value="0.28227124183006536" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="Android Studio default JDK" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

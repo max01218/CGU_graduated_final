@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/upload_bg">
+
+    <Button
+        android:id="@+id/save_button"
+        android:layout_width="176dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="48dp"
+        android:background="@drawable/register_page_button_bg"
+        android:onClick="save"
+        android:text="儲存"
+        android:textSize="15dp"
+        app:layout_constraintEnd_toEndOf="@+id/select_button"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/select_button"
+        app:layout_constraintTop_toBottomOf="@+id/select_button"></Button>
+
+    <Button
+        android:id="@+id/select_button"
+        android:layout_width="176dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="68dp"
+        android:background="@drawable/register_page_button_bg"
+        android:text="選擇"
+        android:textSize="15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.882"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"></Button>
+
+    <TextView
+        android:id="@+id/selectFile"
+        android:layout_width="282dp"
+        android:layout_height="42dp"
+        android:gravity="center"
+        android:hint="選擇欲匯入的文章檔案"
+        android:textColor="@color/navy"
+        android:textSize="20dp"
+        app:layout_constraintBottom_toTopOf="@+id/edit_name"
+        app:layout_constraintEnd_toStartOf="@+id/select_button"
+        app:layout_constraintHorizontal_bias="0.706"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.577" />
+
+    <EditText
+        android:id="@+id/edit_name"
+        android:layout_width="288dp"
+        android:layout_height="45dp"
+        android:layout_marginTop="180dp"
+        android:ems="10"
+        android:gravity="center"
+        android:hint="變更文章名稱"
+        android:inputType="textPersonName"
+        app:layout_constraintEnd_toStartOf="@+id/save_button"
+        app:layout_constraintHorizontal_bias="0.755"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <Button
+        android:id="@+id/return_button"
+        android:layout_width="176dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="796dp"
+        android:background="@drawable/register_page_button_bg"
+        android:text="返回"
+        android:textSize="15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"></Button>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

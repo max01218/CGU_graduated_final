@@ -1,0 +1,1 @@
+/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/build/intermediates/cxx/Debug/4i1s661v/obj/x86

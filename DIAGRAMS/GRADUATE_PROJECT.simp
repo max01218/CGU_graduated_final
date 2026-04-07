@@ -1,0 +1,1810 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="13.40" multi-file="no" uid="simpdc26082b6e354a55864869d3213358fd">
+  <meta>
+    <name>GRADUATE_PROJECT</name>
+    <authors>睿 TW-TPZX15802張</authors>
+    <description />
+  </meta>
+  <counters diagrams="1" models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="lifeline" type="Lifeline" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="drawing-shape" type="Simple Shape" />
+        <value>6</value>
+      </counter>
+      <counter>
+        <item-type type-id="drawing-rounded-rect" type="Rounded Rectangle" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="ui-smartphone" type="Smartphone" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="ui-button" type="Button" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="ui-on-off" type="On Off Box" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="ui-tree" type="Tree" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="ui-time-control" type="Time Control" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="node" type="Node" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="drawing-cube" type="Cube" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="ui-window" type="Window" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="activity-final-node" type="Activity Final Node" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="drawing-inv-rounded-rect" type="Scalloped Rectangle" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="drawing-snipped-rect" type="Snipped Rectangle" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="activity" type="Activity" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="dfd-data-store" type="Data Store" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="dfd-external" type="External" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="state" type="State" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="formatted-text" type="Formatted Text" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="initial-state" type="Initial State" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="final-state" type="Final State" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="actor" type="Actor" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type="Unknown" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="sequence-action" type="Message" />
+        <value>9</value>
+      </counter>
+      <counter>
+        <item-type type-id="fragment" type="Fragment" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="interaction-operand" type="Interaction Operand" />
+        <value>2</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="group" type="Group" />
+        <value>1852</value>
+      </counter>
+      <counter>
+        <item-type type-id="lifeline" type="Lifeline" />
+        <value>5</value>
+      </counter>
+      <counter>
+        <item-type type-id="drawing-shape" type="Simple Shape" />
+        <value>25</value>
+      </counter>
+      <counter>
+        <item-type type-id="drawing-rounded-rect" type="Rounded Rectangle" />
+        <value>32</value>
+      </counter>
+      <counter>
+        <item-type type-id="comment" type="Comment" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="comment-connector" type="Comment Connector" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="relationship" type="Association" />
+        <value>7</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>14</value>
+      </counter>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="association-class-link" type="Association Class Link" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="ui-smartphone" type="Smartphone" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="ui-button" type="Button" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="ui-on-off" type="On Off Box" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="ui-tree" type="Tree" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="ui-time-control" type="Time Control" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="node" type="Node" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="drawing-cube" type="Cube" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="ui-window" type="Window" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="activity-final-node" type="Activity Final Node" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="drawing-inv-rounded-rect" type="Scalloped Rectangle" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="drawing-snipped-rect" type="Snipped Rectangle" />
+        <value>8</value>
+      </counter>
+      <counter>
+        <item-type type-id="activity" type="Activity" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="universal-connector" type="Universal Connector" />
+        <value>35</value>
+      </counter>
+      <counter>
+        <item-type type-id="dfd-data-store" type="Data Store" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="dfd-external" type="External" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="state" type="State" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="choice" type="Choice" />
+        <value>7</value>
+      </counter>
+      <counter>
+        <item-type type-id="fork-state" type="Fork State" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="formatted-text" type="Formatted Text" />
+        <value>25</value>
+      </counter>
+      <counter>
+        <item-type type-id="general-transition" type="Transition" />
+        <value>50</value>
+      </counter>
+      <counter>
+        <item-type type-id="transition" type="Protocol Transition" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="initial-state" type="Initial State" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="final-state" type="Final State" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="join-state" type="Join State" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="actor" type="Actor" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="activation-bar" type="Execution Occurrence" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="sequence-action" type="Message" />
+        <value>13</value>
+      </counter>
+      <counter>
+        <item-type type-id="fragment" type="Fragment" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="interaction-operand" type="Interaction Operand" />
+        <value>3</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlSequenceDiagram</type>
+        <value>1</value>
+      </counter>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlUseCaseDiagram</type>
+        <value>1</value>
+      </counter>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.Wireframing.MobileAppDiagram</type>
+        <value>1</value>
+      </counter>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlDeploymentDiagram</type>
+        <value>1</value>
+      </counter>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.Wireframing.UserInterfaceDiagram</type>
+        <value>1</value>
+      </counter>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlActivityDiagram</type>
+        <value>2</value>
+      </counter>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.Jsd.EntityStructureDiagram</type>
+        <value>1</value>
+      </counter>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.Other.DataFlowDiagram</type>
+        <value>1</value>
+      </counter>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlCommunicationDiagram</type>
+        <value>1</value>
+      </counter>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlStateMachineDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields />
+  </counters>
+  <alias-groups />
+  <management uid="md-6029d62d533d4987ba166d35ce540995" name="" task-id-sequence="0">
+    <persons>
+      <person id="">
+        <first-name>睿</first-name>
+        <last-name>TW-TPZX15802張</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-f5fb8e0a0c844651b7102bb1b31af40f" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types />
+    </custom-types>
+  </types>
+  <items>
+    <item id="2059b20f106643259ab903842514c806" cid="PROP008" type="property" name="" style-class="" owner="6eb36c2de3a74ec5b0149ef84d3827dd" creator="" creation-date="08/22/2022 14:14:30" visibility="private">
+      <feature />
+      <structural-feature type="" type-id="" />
+      <property />
+    </item>
+    <item id="dd4b90761b9543ec8d66405aa2492f34" cid="PROP007" type="property" name="" style-class="" owner="6eb36c2de3a74ec5b0149ef84d3827dd" creator="" creation-date="08/22/2022 14:14:30" visibility="private">
+      <feature />
+      <structural-feature type="" type-id="" />
+      <property />
+    </item>
+    <item id="e5c672cb37cd4f9ab92f90a8b14a87f4" cid="PROP001" type="property" name="" style-class="" owner="e73fa98d310c495e8915c1724b0e2a66" creator="" creation-date="08/22/2022 14:08:44" visibility="private">
+      <feature />
+      <structural-feature type="" type-id="" />
+      <property />
+    </item>
+    <item id="8db8f9c7536c4a44b6f9e22c0d792704" cid="IOP002" type="interaction-operand" name="InteractionOperand2" style-class="" creator="" creation-date="08/22/2022 15:48:51">
+      <fragment operator="">
+        <operands />
+      </fragment>
+      <interaction-operand guard="視線追蹤" />
+    </item>
+    <item id="fe073b9d8c124c2cb558eb2dfff0139f" cid="PROP011" type="property" name="" style-class="" owner="79d9f1e3dd8840c4bfa76401ba8415f1" creator="" creation-date="08/22/2022 14:15:40" visibility="private">
+      <feature />
+      <structural-feature type="" type-id="" />
+      <property />
+    </item>
+    <item id="2242890178d547e1a8fe289d6ca9e687" cid="PROP010" type="property" name="" style-class="" owner="bcec91987c114a9fb237f2780a32fad4" creator="" creation-date="08/22/2022 14:14:57" visibility="private">
+      <feature />
+      <structural-feature type="" type-id="" />
+      <property />
+    </item>
+    <item id="6cd03b83ba544f92b82be351dbc55bb8" cid="PROP009" type="property" name="" style-class="" owner="bcec91987c114a9fb237f2780a32fad4" creator="" creation-date="08/22/2022 14:14:57" visibility="private">
+      <feature />
+      <structural-feature type="" type-id="" />
+      <property />
+    </item>
+    <item id="676c685d84404697a6e841e66980642f" cid="PROP012" type="property" name="" style-class="" owner="79d9f1e3dd8840c4bfa76401ba8415f1" creator="" creation-date="08/22/2022 14:15:40" visibility="private">
+      <feature />
+      <structural-feature type="" type-id="" />
+      <property />
+    </item>
+    <item id="f8a62d5d497d445f96beeadbcf69a54f" cid="PROP002" type="property" name="" style-class="" owner="e73fa98d310c495e8915c1724b0e2a66" creator="" creation-date="08/22/2022 14:08:44" visibility="private">
+      <feature />
+      <structural-feature type="" type-id="" />
+      <property />
+    </item>
+  </items>
+  <models>
+    <model id="pb5fd2b236c2c4d6c88413ba6e26c1769_875562642" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author>睿 TW-TPZX15802張</author>
+        </authors>
+        <description />
+        <creation-date>08/22/2022 12:31:01</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-sequence" id="paa4f0514de82487eb68c177956fb550b_403258937" name="SequenceDiagram1" order-index="1" uid="" auto-routed-paths="false" default-line-style="default" view-location="0,-685">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>睿 TW-TPZX15802張</author>
+          </authors>
+          <description />
+          <creation-date>08/22/2022 12:31:01</creation-date>
+          <change-date>08/22/2022 15:48:51</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="7e75b7a758304bbfa2e7ca66f493cc23" cid="SM012" type="sequence-action" name="Message9" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:46:39" from="di1d4c96e9053d465085a927b9b1dd4df41416" to="dibd3fc5acdc394b1fbec99ae7140580542378" visibility="package">
+            <sequence-action type="reply" message="回傳圖片" is-asynchronous="false" return-value="" assign-to-variable="">
+              <parameters />
+            </sequence-action>
+          </item>
+          <item id="f63b0a3bd27c439f8d295181fde91e74" cid="SM010" type="sequence-action" name="Message7" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:45:53" from="90d4f980656f42d79a2523f3e6eee670" to="dibd3fc5acdc394b1fbec99ae7140580542378" visibility="package">
+            <sequence-action type="call" message="關鍵字選取" is-asynchronous="false" return-value="" assign-to-variable="">
+              <parameters />
+            </sequence-action>
+          </item>
+          <item id="06832247fa8b4aca800369c5bdee4603" cid="AC001" type="actor" name="使用者" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:33:34">
+            <owned-items>
+              <owned-item ref="90d4f980656f42d79a2523f3e6eee670" />
+            </owned-items>
+          </item>
+          <item id="e4da4f852fcc4709b46235d0012e1a24" cid="LL003" type="lifeline" name="手機APP" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:33:36">
+            <owned-items>
+              <owned-item ref="dibd3fc5acdc394b1fbec99ae7140580542378" />
+            </owned-items>
+            <lifeline classifier-name="" selector="" is-multi-object="false" />
+          </item>
+          <item id="90d4f980656f42d79a2523f3e6eee670" cid="AB001" type="activation-bar" name="ExecutionOccurrence1" style-class="" owner="06832247fa8b4aca800369c5bdee4603" change-tracking-state="added" creator="" creation-date="08/22/2022 15:35:53" />
+          <item id="di502a29bd39764c8e99524a38716065f33290" cid="SM006" type="sequence-action" name="Message2" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:37:15" visibility="package">
+            <sequence-action type="call" message="抓取目標文章or存入文章" is-asynchronous="false" return-value="" assign-to-variable="">
+              <parameters />
+            </sequence-action>
+          </item>
+          <item id="cc8033e89c3b4bba977ae2dba3a72531" cid="SM002" type="sequence-action" name="Message1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:36:50" from="90d4f980656f42d79a2523f3e6eee670" to="dibd3fc5acdc394b1fbec99ae7140580542378" visibility="package">
+            <sequence-action type="call" message="文章匯入" is-asynchronous="false" return-value="" assign-to-variable="">
+              <parameters />
+            </sequence-action>
+          </item>
+          <item id="d4bdb8c1f61d42f8883564e06fc19f5a" cid="FR001" type="fragment" name="Fragment1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:46:57">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="3" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <fragment operator="loop">
+              <operands>
+                <operand uid="3b002caafcc645538ee75dff702cba29" />
+                <operand uid="8db8f9c7536c4a44b6f9e22c0d792704" />
+              </operands>
+            </fragment>
+          </item>
+          <item id="di1ad9d292b41344068fa9aed162d0d0827440" cid="SM007" type="sequence-action" name="Message1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:36:50" visibility="package">
+            <sequence-action type="call" message="文章選擇" is-asynchronous="false" return-value="" assign-to-variable="">
+              <parameters />
+            </sequence-action>
+          </item>
+          <item id="43eb152b1dce4e6397b9d0c03fed4aa3" cid="SM004" type="sequence-action" name="Message3" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:37:37" from="di1d4c96e9053d465085a927b9b1dd4df41416" to="dibd3fc5acdc394b1fbec99ae7140580542378" visibility="package">
+            <sequence-action type="reply" message="顯示文章" is-asynchronous="false" return-value="" assign-to-variable="">
+              <parameters />
+            </sequence-action>
+          </item>
+          <item id="11c3dfc6be0a4e4792ebb1e432ec6974" cid="SM003" type="sequence-action" name="Message2" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:37:15" from="dibd3fc5acdc394b1fbec99ae7140580542378" to="di1d4c96e9053d465085a927b9b1dd4df41416" visibility="package">
+            <sequence-action type="call" message="存入文章和關鍵字圖片存取" is-asynchronous="false" return-value="" assign-to-variable="">
+              <parameters />
+            </sequence-action>
+          </item>
+          <item id="1bff615fee1648aaa0ccda95b021c1fa" cid="SM005" type="sequence-action" name="Message4" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:40:17" from="90d4f980656f42d79a2523f3e6eee670" to="dibd3fc5acdc394b1fbec99ae7140580542378" visibility="package">
+            <sequence-action type="call" message="前鏡頭抓取使用者臉部" is-asynchronous="false" return-value="" assign-to-variable="">
+              <parameters />
+            </sequence-action>
+          </item>
+          <item id="dibd3fc5acdc394b1fbec99ae7140580542378" cid="AB002" type="activation-bar" name="ExecutionOccurrence1" style-class="" owner="e4da4f852fcc4709b46235d0012e1a24" change-tracking-state="added" creator="" creation-date="08/22/2022 15:35:53" visibility="undefined">
+            <activation-bar lifeline-ref="e4da4f852fcc4709b46235d0012e1a24" />
+          </item>
+          <item id="156ce3c0417c4471b2b3800afd3782e2" cid="SM008" type="sequence-action" name="Message5" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:44:13" from="dibd3fc5acdc394b1fbec99ae7140580542378" to="di1d4c96e9053d465085a927b9b1dd4df41416" visibility="package">
+            <sequence-action type="call" message="傳送使用者臉部資訊" is-asynchronous="false" return-value="" assign-to-variable="">
+              <parameters />
+            </sequence-action>
+          </item>
+          <item id="e80422380f3b4dd281f37ee97c0c2f32" cid="SM009" type="sequence-action" name="Message6" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:45:28" from="di1d4c96e9053d465085a927b9b1dd4df41416" to="dibd3fc5acdc394b1fbec99ae7140580542378" visibility="package">
+            <sequence-action type="reply" message="視線注視位置" is-asynchronous="false" return-value="" assign-to-variable="">
+              <parameters />
+            </sequence-action>
+          </item>
+          <item id="6ba1a00de1a54a8a857cc21a3cfd42b3" cid="LL004" type="lifeline" name="伺服器" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:33:40">
+            <owned-items>
+              <owned-item ref="di1d4c96e9053d465085a927b9b1dd4df41416" />
+            </owned-items>
+            <lifeline classifier-name="" selector="" is-multi-object="false" />
+          </item>
+          <item id="e287f70c409441e6b045985dfdbffba8" cid="SM011" type="sequence-action" name="Message8" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:46:06" from="dibd3fc5acdc394b1fbec99ae7140580542378" to="di1d4c96e9053d465085a927b9b1dd4df41416" visibility="package">
+            <sequence-action type="send" message="抓取所選定關鍵字相關圖片" is-asynchronous="false" return-value="" assign-to-variable="">
+              <parameters />
+            </sequence-action>
+          </item>
+          <item id="di1d4c96e9053d465085a927b9b1dd4df41416" cid="AB003" type="activation-bar" name="ExecutionOccurrence1" style-class="" owner="6ba1a00de1a54a8a857cc21a3cfd42b3" change-tracking-state="added" creator="" creation-date="08/22/2022 15:35:53" visibility="undefined">
+            <activation-bar lifeline-ref="6ba1a00de1a54a8a857cc21a3cfd42b3" />
+          </item>
+        </abstract-items>
+        <layer id="33befa9b1bc04c0081e16e2c41129e4d" name="Default" visible="true" enabled="true" locked="false">
+          <item id="06832247fa8b4aca800369c5bdee4603" iid="6584100a8f3c4ce0b9a161b05e987a20" creation-date="08/22/2022 15:33:34" order-index="0" type="lifeline">
+            <layout ax="318" ay="-583" awidth="140" aheight="638" x="318" y="-583" width="140" height="500" expanded="318,-583,140,500" collapsed="0,0,0,0" container-layout="simple">
+              <container-layout padding="10,10,10,10" />
+            </layout>
+          </item>
+          <item id="e4da4f852fcc4709b46235d0012e1a24" iid="fe610f5a51594b439ae08857e0585e6d" creation-date="08/22/2022 15:33:36" order-index="1" type="lifeline">
+            <layout ax="656" ay="-583" awidth="140" aheight="628" x="656" y="-583" width="140" height="628" expanded="656,-583,140,628" collapsed="0,0,0,0" rotation-center="0,-64" container-layout="simple">
+              <container-layout padding="10,10,10,10" />
+            </layout>
+          </item>
+          <item id="dibd3fc5acdc394b1fbec99ae7140580542378" iid="6ece2a7d34914c7b8180b92e390402a9" container="e4da4f852fcc4709b46235d0012e1a24" container-iid="fe610f5a51594b439ae08857e0585e6d" creation-date="08/22/2022 15:35:53" order-index="3" type="entity">
+            <layout ax="716" ay="-477" awidth="20" aheight="483" x="716" y="-477" width="20" height="483" expanded="716,-477,20,343" collapsed="0,0,0,0" rotation-center="0,-27.5" container-layout="simple">
+              <container-layout padding="10,10,10,10" />
+            </layout>
+          </item>
+          <item id="90d4f980656f42d79a2523f3e6eee670" iid="ad6b248d16ba4290995875949fa7a6f2" container="06832247fa8b4aca800369c5bdee4603" container-iid="6584100a8f3c4ce0b9a161b05e987a20" creation-date="08/22/2022 15:35:53" order-index="3" type="entity">
+            <layout ax="378" ay="-477" awidth="20" aheight="483" x="378" y="-477" width="20" height="483" expanded="378,-477,20,343" collapsed="0,0,0,0" rotation-center="0,-27.5" container-layout="simple">
+              <container-layout padding="10,10,10,10" />
+            </layout>
+          </item>
+          <item id="6ba1a00de1a54a8a857cc21a3cfd42b3" iid="87a21386ff66448eacf56f2e75ce69f9" creation-date="08/22/2022 15:33:40" order-index="2" type="lifeline">
+            <layout ax="1062" ay="-583" awidth="140" aheight="638" x="1062" y="-583" width="140" height="500" expanded="1062,-583,140,500" collapsed="0,0,0,0" container-layout="simple">
+              <container-layout padding="10,10,10,10" />
+            </layout>
+          </item>
+          <item id="di1d4c96e9053d465085a927b9b1dd4df41416" iid="54e1208936a34d81ae9ac83a2db62286" container="6ba1a00de1a54a8a857cc21a3cfd42b3" container-iid="87a21386ff66448eacf56f2e75ce69f9" creation-date="08/22/2022 15:35:53" order-index="3" type="entity">
+            <layout ax="1122" ay="-477" awidth="20" aheight="483" x="1122" y="-477" width="20" height="483" expanded="1122,-477,20,343" collapsed="0,0,0,0" rotation-center="0,-27.5" container-layout="simple">
+              <container-layout padding="10,10,10,10" />
+            </layout>
+          </item>
+          <item id="cc8033e89c3b4bba977ae2dba3a72531" iid="c472869a14c848d494098cf97519628c" creation-date="08/22/2022 15:36:50" order-index="4" type="relation">
+            <layout message-x="557" message-y="-440" line-style="oblique" lock-start-point="true" lock-end-point="true" start-absolute-lock="true" end-absolute-lock="true" lock-to-fields="false" auto-path="" x1="398" y1="-460" x2="716" y2="-460" start-border-pos="0.25879917184265" end-border-pos="0.99120082815735" start-local-pos="17" end-local-pos="17" name-position="0,20">
+              <points>
+                <point x="398" y="-460" />
+                <point x="716" y="-460" />
+              </points>
+            </layout>
+            <relation from="90d4f980656f42d79a2523f3e6eee670" from-iid="ad6b248d16ba4290995875949fa7a6f2" to="dibd3fc5acdc394b1fbec99ae7140580542378" to-iid="6ece2a7d34914c7b8180b92e390402a9" />
+            <sequence-action show-sequence-number="false" />
+          </item>
+          <item id="11c3dfc6be0a4e4792ebb1e432ec6974" iid="f498c9e08ebb48ba949b2c4b4a7b3f65" creation-date="08/22/2022 15:37:15" order-index="5" type="relation">
+            <layout message-x="929" message-y="-444" line-style="oblique" lock-start-point="true" lock-end-point="true" start-absolute-lock="true" end-absolute-lock="true" lock-to-fields="false" auto-path="" x1="736" y1="-464" x2="1122" y2="-464" start-border-pos="0.256728778467909" end-border-pos="0.993271221532091" start-local-pos="13" end-local-pos="13" name-position="0,20">
+              <points>
+                <point x="736" y="-464" />
+                <point x="1122" y="-464" />
+              </points>
+            </layout>
+            <relation from="dibd3fc5acdc394b1fbec99ae7140580542378" from-iid="6ece2a7d34914c7b8180b92e390402a9" to="di1d4c96e9053d465085a927b9b1dd4df41416" to-iid="54e1208936a34d81ae9ac83a2db62286" />
+            <sequence-action show-sequence-number="false" />
+          </item>
+          <item id="43eb152b1dce4e6397b9d0c03fed4aa3" iid="850b2d777db5425cbb47e6b587836460" creation-date="08/22/2022 15:37:37" order-index="6" type="relation">
+            <layout message-x="929" message-y="-331" line-style="oblique" lock-start-point="true" lock-end-point="true" start-absolute-lock="true" end-absolute-lock="true" lock-to-fields="false" auto-path="" x1="1122" y1="-351" x2="736" y2="-351" start-border-pos="0.934782608695652" end-border-pos="0.315217391304348" start-local-pos="126" end-local-pos="126" name-position="0,20">
+              <points>
+                <point x="1122" y="-351" />
+                <point x="736" y="-351" />
+              </points>
+            </layout>
+            <relation from="di1d4c96e9053d465085a927b9b1dd4df41416" from-iid="54e1208936a34d81ae9ac83a2db62286" to="dibd3fc5acdc394b1fbec99ae7140580542378" to-iid="6ece2a7d34914c7b8180b92e390402a9" />
+            <sequence-action show-sequence-number="false" />
+          </item>
+          <item id="1bff615fee1648aaa0ccda95b021c1fa" iid="a87c5a1403bd44f39e18af30f5c2d149" creation-date="08/22/2022 15:40:17" order-index="7" type="relation">
+            <layout message-x="557" message-y="-246" line-style="oblique" lock-start-point="true" lock-end-point="true" start-absolute-lock="true" end-absolute-lock="true" lock-to-fields="false" auto-path="" x1="398" y1="-267" x2="716" y2="-267" start-border-pos="0.358695652173913" end-border-pos="0.891304347826087" start-local-pos="210" end-local-pos="210" name-position="0,21">
+              <points>
+                <point x="398" y="-267" />
+                <point x="716" y="-267" />
+              </points>
+            </layout>
+            <relation from="90d4f980656f42d79a2523f3e6eee670" from-iid="ad6b248d16ba4290995875949fa7a6f2" to="dibd3fc5acdc394b1fbec99ae7140580542378" to-iid="6ece2a7d34914c7b8180b92e390402a9" />
+            <sequence-action show-sequence-number="false" />
+          </item>
+          <item id="di502a29bd39764c8e99524a38716065f33290" iid="92ecf135db6940f5bd901bd06ab432be" creation-date="08/22/2022 15:37:15" order-index="5" type="relation">
+            <layout message-x="929" message-y="-381" line-style="oblique" lock-start-point="true" lock-end-point="true" start-absolute-lock="true" end-absolute-lock="true" lock-to-fields="false" auto-path="" x1="736" y1="-401" x2="1122" y2="-401" start-border-pos="-1" end-border-pos="-1" start-local-pos="13" end-local-pos="13" name-position="0,20">
+              <points>
+                <point x="736" y="-401" />
+                <point x="1122" y="-401" />
+              </points>
+            </layout>
+            <relation />
+            <sequence-action show-sequence-number="false" />
+          </item>
+          <item id="di1ad9d292b41344068fa9aed162d0d0827440" iid="b916860d59d04e53906f672af998cdee" creation-date="08/22/2022 15:36:50" order-index="4" type="relation">
+            <layout message-x="557" message-y="-383" line-style="oblique" lock-start-point="true" lock-end-point="true" start-absolute-lock="true" end-absolute-lock="true" lock-to-fields="false" auto-path="" x1="398" y1="-403" x2="716" y2="-403" start-border-pos="-1" end-border-pos="-1" start-local-pos="83" end-local-pos="83" name-position="0,20">
+              <points>
+                <point x="398" y="-403" />
+                <point x="716" y="-403" />
+              </points>
+            </layout>
+            <relation />
+            <sequence-action show-sequence-number="false" />
+          </item>
+          <item id="156ce3c0417c4471b2b3800afd3782e2" iid="c58d83bae4bc481da104217768a3adc5" creation-date="08/22/2022 15:44:13" order-index="8" type="relation">
+            <layout message-x="929" message-y="-249" line-style="oblique" lock-start-point="true" lock-end-point="true" start-absolute-lock="true" end-absolute-lock="true" lock-to-fields="false" auto-path="" x1="736" y1="-269" x2="1122" y2="-269" start-border-pos="0.357660455486542" end-border-pos="0.892339544513458" start-local-pos="208" end-local-pos="208" name-position="0,20">
+              <points>
+                <point x="736" y="-269" />
+                <point x="1122" y="-269" />
+              </points>
+            </layout>
+            <relation from="dibd3fc5acdc394b1fbec99ae7140580542378" from-iid="6ece2a7d34914c7b8180b92e390402a9" to="di1d4c96e9053d465085a927b9b1dd4df41416" to-iid="54e1208936a34d81ae9ac83a2db62286" />
+            <sequence-action show-sequence-number="false" />
+          </item>
+          <item id="e80422380f3b4dd281f37ee97c0c2f32" iid="8be6cfe031854de3844a7dba31c881c2" creation-date="08/22/2022 15:45:28" order-index="9" type="relation">
+            <layout message-x="929" message-y="-191" line-style="oblique" lock-start-point="true" lock-end-point="true" start-absolute-lock="true" end-absolute-lock="true" lock-to-fields="false" auto-path="" x1="1122" y1="-211" x2="736" y2="-211" start-border-pos="0.86231884057971" end-border-pos="0.38768115942029" start-local-pos="266" end-local-pos="266" name-position="0,20">
+              <points>
+                <point x="1122" y="-211" />
+                <point x="736" y="-211" />
+              </points>
+            </layout>
+            <relation from="di1d4c96e9053d465085a927b9b1dd4df41416" from-iid="54e1208936a34d81ae9ac83a2db62286" to="dibd3fc5acdc394b1fbec99ae7140580542378" to-iid="6ece2a7d34914c7b8180b92e390402a9" />
+            <sequence-action show-sequence-number="false" />
+          </item>
+          <item id="f63b0a3bd27c439f8d295181fde91e74" iid="c80f3dc969a84b698a5037488745b020" creation-date="08/22/2022 15:45:53" order-index="10" type="relation">
+            <layout message-x="557" message-y="-68" line-style="oblique" lock-start-point="true" lock-end-point="true" start-absolute-lock="true" end-absolute-lock="true" lock-to-fields="false" auto-path="" x1="398" y1="-88" x2="716" y2="-88" start-border-pos="0.451345755693582" end-border-pos="0.798654244306418" start-local-pos="389" end-local-pos="389" name-position="0,20">
+              <points>
+                <point x="398" y="-88" />
+                <point x="716" y="-88" />
+              </points>
+            </layout>
+            <relation from="90d4f980656f42d79a2523f3e6eee670" from-iid="ad6b248d16ba4290995875949fa7a6f2" to="dibd3fc5acdc394b1fbec99ae7140580542378" to-iid="6ece2a7d34914c7b8180b92e390402a9" />
+            <sequence-action show-sequence-number="false" />
+          </item>
+          <item id="e287f70c409441e6b045985dfdbffba8" iid="81f0a9b5839943d6bf7aa9ae545d77d4" creation-date="08/22/2022 15:46:06" order-index="11" type="relation">
+            <layout message-x="929" message-y="-67" line-style="oblique" lock-start-point="true" lock-end-point="true" start-absolute-lock="true" end-absolute-lock="true" lock-to-fields="false" auto-path="" x1="736" y1="-87" x2="1122" y2="-87" start-border-pos="0.451863354037267" end-border-pos="0.798136645962733" start-local-pos="390" end-local-pos="390" name-position="0,20">
+              <points>
+                <point x="736" y="-87" />
+                <point x="1122" y="-87" />
+              </points>
+            </layout>
+            <relation from="dibd3fc5acdc394b1fbec99ae7140580542378" from-iid="6ece2a7d34914c7b8180b92e390402a9" to="di1d4c96e9053d465085a927b9b1dd4df41416" to-iid="54e1208936a34d81ae9ac83a2db62286" />
+            <sequence-action show-sequence-number="false" />
+          </item>
+          <item id="d4bdb8c1f61d42f8883564e06fc19f5a" iid="429a3580e34b4b89950b7294fafdc4e3" creation-date="08/22/2022 15:46:57" order-index="13" type="entity">
+            <layout ax="266" ay="-313" awidth="971" aheight="184" x="266" y="-313" width="971" height="184" expanded="266,-313,971,184" collapsed="0,0,0,0" rotation-center="-565.5,-37" container-layout="simple">
+              <container-layout padding="10,10,10,10" />
+            </layout>
+          </item>
+          <item id="7e75b7a758304bbfa2e7ca66f493cc23" iid="706d487aa5fc4a38bad61a4da75c7a2d" creation-date="08/22/2022 15:46:39" order-index="12" type="relation">
+            <layout message-x="929" message-y="-6" line-style="oblique" lock-start-point="true" lock-end-point="true" start-absolute-lock="true" end-absolute-lock="true" lock-to-fields="false" auto-path="" x1="1122" y1="-26" x2="736" y2="-26" start-border-pos="0.76656314699793" end-border-pos="0.48343685300207" start-local-pos="451" end-local-pos="451" name-position="0,20">
+              <points>
+                <point x="1122" y="-26" />
+                <point x="736" y="-26" />
+              </points>
+            </layout>
+            <relation from="di1d4c96e9053d465085a927b9b1dd4df41416" from-iid="54e1208936a34d81ae9ac83a2db62286" to="dibd3fc5acdc394b1fbec99ae7140580542378" to-iid="6ece2a7d34914c7b8180b92e390402a9" />
+            <sequence-action show-sequence-number="false" />
+          </item>
+          <item id="8db8f9c7536c4a44b6f9e22c0d792704" iid="18ed68c4ad9248baa7cb47b1020c3035" container="d4bdb8c1f61d42f8883564e06fc19f5a" container-iid="429a3580e34b4b89950b7294fafdc4e3" creation-date="08/22/2022 15:48:51" order-index="14" type="entity">
+            <layout ax="266" ay="-283.1738" awidth="971" aheight="154.1738" x="280" y="-288.1738" width="919" height="254.1738" />
+          </item>
+        </layer>
+      </diagram>
+      <diagram type="uml-usecase" id="pb1ae1babafe247daa7212cc6e80c0e89_205350706" name="UseCaseDiagram1" order-index="2" overview-order-index="0" uid="" auto-routed-paths="false" default-line-style="default" view-location="0,90">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>睿 TW-TPZX15802張</author>
+          </authors>
+          <description />
+          <creation-date>08/22/2022 14:05:10</creation-date>
+          <change-date>08/22/2022 14:15:40</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="dib1f9b768768c41c39236904a00eea7db3394" cid="PROP004" type="property" name="" style-class="" owner="dicf67aca69a7f46d5bf344bbfc9ef82ad4867" creator="" creation-date="08/22/2022 14:08:44" visibility="private">
+            <feature />
+            <structural-feature type="" type-id="" />
+            <property />
+          </item>
+          <item id="di7e7e80c69fe24013b63426efb9c9e1fd4719" cid="ELEM010" type="drawing-rounded-rect" name="RoundedRectangle1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:06:36">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <drawing>
+              <text>成果顯示</text>
+            </drawing>
+            <drawing-rounded-rect radius="20,20,20,20" />
+          </item>
+          <item id="79d9f1e3dd8840c4bfa76401ba8415f1" cid="REL006" type="relationship" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:15:40" from="di98faf14e76eb47569f83bf25b0640b771925" to="di7e7e80c69fe24013b63426efb9c9e1fd4719" visibility="package">
+            <owned-items>
+              <owned-item ref="fe073b9d8c124c2cb558eb2dfff0139f" />
+              <owned-item ref="676c685d84404697a6e841e66980642f" />
+            </owned-items>
+            <relation from="di98faf14e76eb47569f83bf25b0640b771925" to="di7e7e80c69fe24013b63426efb9c9e1fd4719" derived="false">
+              <start-role id="umlar-37172763-3d70-4e62-9f06-1c68c81d2885" name="" navigability="" association-type="association" visibility="private" property-ref="fe073b9d8c124c2cb558eb2dfff0139f" />
+              <end-role id="umlar-93be1f72-63d7-4540-ab0c-4f76f303e619" name="" navigability="" association-type="association" visibility="private" property-ref="676c685d84404697a6e841e66980642f" />
+            </relation>
+          </item>
+          <item id="di039e6d9b8c224663991003fce9e0d3b71925" cid="PROP005" type="property" name="" style-class="" owner="di98faf14e76eb47569f83bf25b0640b771925" creator="" creation-date="08/22/2022 14:08:44" visibility="private">
+            <feature />
+            <structural-feature type="" type-id="" />
+            <property />
+          </item>
+          <item id="di050747b432a246dfbf60b50c19ce041a3394" cid="PROP003" type="property" name="" style-class="" owner="dicf67aca69a7f46d5bf344bbfc9ef82ad4867" creator="" creation-date="08/22/2022 14:08:44" visibility="private">
+            <feature />
+            <structural-feature type="" type-id="" />
+            <property />
+          </item>
+          <item id="di124c6d151d904cb7a9317f70c4f43fdf7306" cid="ELEM009" type="drawing-rounded-rect" name="RoundedRectangle1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:06:36">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <drawing>
+              <text>圖片顯示</text>
+            </drawing>
+            <drawing-rounded-rect radius="20,20,20,20" />
+          </item>
+          <item id="die4636c85490d457f95f2439ef070241b4050" cid="ELEM005" type="drawing-rounded-rect" name="RoundedRectangle1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:06:36">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <drawing>
+              <text>輔助閱讀</text>
+            </drawing>
+            <drawing-rounded-rect radius="20,20,20,20" />
+          </item>
+          <item id="bcec91987c114a9fb237f2780a32fad4" cid="REL005" type="relationship" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:14:57" from="6eb36c2de3a74ec5b0149ef84d3827dd" to="di124c6d151d904cb7a9317f70c4f43fdf7306" visibility="package">
+            <owned-items>
+              <owned-item ref="6cd03b83ba544f92b82be351dbc55bb8" />
+              <owned-item ref="2242890178d547e1a8fe289d6ca9e687" />
+            </owned-items>
+            <relation from="6eb36c2de3a74ec5b0149ef84d3827dd" to="di124c6d151d904cb7a9317f70c4f43fdf7306" derived="false">
+              <start-role id="umlar-8c3f696d-9829-4e6d-b33b-0010b325bd14" name="" navigability="" association-type="association" visibility="private" property-ref="6cd03b83ba544f92b82be351dbc55bb8" />
+              <end-role id="umlar-22577441-4484-4459-9963-6d9e9763097a" name="" navigability="" association-type="association" visibility="private" property-ref="2242890178d547e1a8fe289d6ca9e687" />
+            </relation>
+          </item>
+          <item id="e73fa98d310c495e8915c1724b0e2a66" cid="REL001" type="relationship" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:08:44" from="b453c5b59eca4cb7a3be2ac70cf1b1f5" visibility="package">
+            <owned-items>
+              <owned-item ref="e5c672cb37cd4f9ab92f90a8b14a87f4" />
+              <owned-item ref="f8a62d5d497d445f96beeadbcf69a54f" />
+            </owned-items>
+            <relation from="b453c5b59eca4cb7a3be2ac70cf1b1f5" to="b453c5b59eca4cb7a3be2ac70cf1b1f5" derived="false">
+              <start-role id="umlar-903adca2-633c-4a54-a90b-e428e6198d80" name="" navigability="" association-type="association" visibility="private" property-ref="e5c672cb37cd4f9ab92f90a8b14a87f4" />
+              <end-role id="umlar-e11bfef7-1284-400c-9dbb-344934ee1c8f" name="" navigability="" association-type="association" visibility="private" property-ref="f8a62d5d497d445f96beeadbcf69a54f" />
+            </relation>
+          </item>
+          <item id="dicf67aca69a7f46d5bf344bbfc9ef82ad4867" cid="REL002" type="relationship" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:08:44" from="e73fa98d310c495e8915c1724b0e2a66" to="dide22009098014bcfa0c8358d9ece41b44867" visibility="package">
+            <relation from="e73fa98d310c495e8915c1724b0e2a66" to="b453c5b59eca4cb7a3be2ac70cf1b1f5" derived="false">
+              <start-role id="umlar-903adca2-633c-4a54-a90b-e428e6198d80" name="" navigability="" association-type="association" visibility="private" property-ref="di050747b432a246dfbf60b50c19ce041a3394" />
+              <end-role id="umlar-e11bfef7-1284-400c-9dbb-344934ee1c8f" name="" navigability="" association-type="association" visibility="private" property-ref="dib1f9b768768c41c39236904a00eea7db3394" />
+            </relation>
+          </item>
+          <item id="b453c5b59eca4cb7a3be2ac70cf1b1f5" cid="ELEM001" type="drawing-rounded-rect" name="RoundedRectangle1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:06:36">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="Arial Black;12;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="Arial Black;12;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <drawing>
+              <text>CONCENTRACER
+</text>
+            </drawing>
+            <drawing-rounded-rect radius="20,20,20,20" />
+          </item>
+          <item id="di1ef3032d858c418d9147ac0dff37fdfd1925" cid="PROP006" type="property" name="" style-class="" owner="di98faf14e76eb47569f83bf25b0640b771925" creator="" creation-date="08/22/2022 14:08:44" visibility="private">
+            <feature />
+            <structural-feature type="" type-id="" />
+            <property />
+          </item>
+          <item id="di43816f90c99b4c70b76e1d3742aa72876462" cid="ELEM004" type="drawing-rounded-rect" name="RoundedRectangle1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:06:36">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <drawing>
+              <text>文章編輯</text>
+            </drawing>
+            <drawing-rounded-rect radius="20,20,20,20" />
+          </item>
+          <item id="6eb36c2de3a74ec5b0149ef84d3827dd" cid="REL004" type="relationship" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:14:30" from="die4636c85490d457f95f2439ef070241b4050" to="di742b543b49094c6db920c5eea0fbb1f11592" visibility="package">
+            <owned-items>
+              <owned-item ref="dd4b90761b9543ec8d66405aa2492f34" />
+              <owned-item ref="2059b20f106643259ab903842514c806" />
+            </owned-items>
+            <relation from="die4636c85490d457f95f2439ef070241b4050" to="di742b543b49094c6db920c5eea0fbb1f11592" derived="false">
+              <start-role id="umlar-4351f6bd-eec2-43b7-ad1e-e7eed4e5ee27" name="" navigability="" association-type="association" visibility="private" property-ref="dd4b90761b9543ec8d66405aa2492f34" />
+              <end-role id="umlar-77ae88f1-8e1d-490d-ae24-59ef58f6adfa" name="" navigability="" association-type="association" visibility="private" property-ref="2059b20f106643259ab903842514c806" />
+            </relation>
+          </item>
+          <item id="di742b543b49094c6db920c5eea0fbb1f11592" cid="ELEM006" type="drawing-rounded-rect" name="RoundedRectangle1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:06:36">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <drawing>
+              <text>注視點標記</text>
+            </drawing>
+            <drawing-rounded-rect radius="20,20,20,20" />
+          </item>
+          <item id="di98faf14e76eb47569f83bf25b0640b771925" cid="REL003" type="relationship" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:08:44" from="e73fa98d310c495e8915c1724b0e2a66" visibility="package">
+            <relation from="e73fa98d310c495e8915c1724b0e2a66" to="b453c5b59eca4cb7a3be2ac70cf1b1f5" derived="false">
+              <start-role id="umlar-903adca2-633c-4a54-a90b-e428e6198d80" name="" navigability="" association-type="association" visibility="private" property-ref="di039e6d9b8c224663991003fce9e0d3b71925" />
+              <end-role id="umlar-e11bfef7-1284-400c-9dbb-344934ee1c8f" name="" navigability="" association-type="association" visibility="private" property-ref="di1ef3032d858c418d9147ac0dff37fdfd1925" />
+            </relation>
+          </item>
+          <item id="dide22009098014bcfa0c8358d9ece41b44867" cid="ELEM002" type="drawing-rounded-rect" name="RoundedRectangle1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:06:36">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <drawing>
+              <text>匯入文章</text>
+            </drawing>
+            <drawing-rounded-rect radius="20,20,20,20" />
+          </item>
+        </abstract-items>
+        <layer id="ed2562cd99bb4ee1afaf88f20e943d8b" name="Default" visible="true" enabled="true" locked="false">
+          <item id="b453c5b59eca4cb7a3be2ac70cf1b1f5" iid="a5251bd329a64e09a4e09475386f87df" creation-date="08/22/2022 14:06:36" order-index="0" type="entity">
+            <layout ax="155" ay="301" awidth="169" aheight="87" x="155" y="301" width="188" height="87" rotation-center="9.5,0" />
+          </item>
+          <item id="e73fa98d310c495e8915c1724b0e2a66" iid="5611186808814be2b5dafc5a04a51fcd" creation-date="08/22/2022 14:08:44" order-index="1" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="324" y1="344" x2="476" y2="344" start-border-pos="0.373563218390805" end-border-pos="0.876436781609195" start-local-pos="43" end-local-pos="43" name-position="0,20">
+              <points>
+                <point x="324" y="344" />
+                <point x="476" y="344" />
+              </points>
+            </layout>
+            <relation from="b453c5b59eca4cb7a3be2ac70cf1b1f5" from-iid="a5251bd329a64e09a4e09475386f87df" />
+          </item>
+          <item id="dide22009098014bcfa0c8358d9ece41b44867" iid="f5666507997248d2a4ea4e69d146cd26" creation-date="08/22/2022 14:06:36" order-index="0" type="entity">
+            <layout ax="476" ay="152" awidth="188" aheight="87" x="-10" y="-159" width="0" height="0" />
+          </item>
+          <item id="dicf67aca69a7f46d5bf344bbfc9ef82ad4867" iid="07ea912c53a34e26be28538b29918118" creation-date="08/22/2022 14:08:44" order-index="1" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="400" y1="344" x2="476" y2="195" start-border-pos="0.5" end-border-pos="0.876436781609195" start-local-pos="25" end-local-pos="43" name-position="0,20">
+              <points>
+                <point x="400" y="344" />
+                <point x="401" y="195" />
+                <point x="476" y="195" />
+              </points>
+            </layout>
+            <relation from="e73fa98d310c495e8915c1724b0e2a66" from-iid="5611186808814be2b5dafc5a04a51fcd" to="dide22009098014bcfa0c8358d9ece41b44867" to-iid="f5666507997248d2a4ea4e69d146cd26" />
+          </item>
+          <item id="di98faf14e76eb47569f83bf25b0640b771925" iid="c5f42f5fac384a7f9e449e468cb84bd8" creation-date="08/22/2022 14:08:44" order-index="1" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="400" y1="344" x2="476" y2="493" start-border-pos="0.5" end-border-pos="0.876436781609195" start-local-pos="25" end-local-pos="43" name-position="0,20">
+              <points>
+                <point x="400" y="344" />
+                <point x="400" y="493" />
+                <point x="476" y="493" />
+              </points>
+            </layout>
+            <relation from="e73fa98d310c495e8915c1724b0e2a66" from-iid="5611186808814be2b5dafc5a04a51fcd" />
+          </item>
+          <item id="di43816f90c99b4c70b76e1d3742aa72876462" iid="d1db7cfa68f74a7cab916fb04d943f1d" creation-date="08/22/2022 14:06:36" order-index="0" type="entity">
+            <layout ax="476" ay="301" awidth="188" aheight="87" x="476" y="301" width="188" height="87" />
+          </item>
+          <item id="die4636c85490d457f95f2439ef070241b4050" iid="9b49c4637f7f4f658026cfc365c53d83" creation-date="08/22/2022 14:06:36" order-index="0" type="entity">
+            <layout ax="476" ay="450" awidth="188" aheight="87" x="476" y="450" width="188" height="87" />
+          </item>
+          <item id="di742b543b49094c6db920c5eea0fbb1f11592" iid="db3e20444de54c6a9e48b9fde5702b3e" creation-date="08/22/2022 14:06:36" order-index="0" type="entity">
+            <layout ax="745" ay="417" awidth="116" aheight="58" x="861" y="431" width="116" height="58" rotation-center="36,-14.5" />
+          </item>
+          <item id="di124c6d151d904cb7a9317f70c4f43fdf7306" iid="16e9f5a14eed43ff82696b2389032a67" creation-date="08/22/2022 14:06:36" order-index="0" type="entity">
+            <layout ax="745" ay="524" awidth="116" aheight="58" x="745" y="524" width="116" height="58" rotation-center="36,-14.5" />
+          </item>
+          <item id="6eb36c2de3a74ec5b0149ef84d3827dd" iid="8a0040cb828b4dfeb2417709df3b16a9" creation-date="08/22/2022 14:14:30" order-index="2" type="relation">
+            <layout start-role-position="25,15" end-role-position="-57.17779,-209.0888" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="664" y1="494" x2="745" y2="446" start-border-pos="0.376436781609195" end-border-pos="0.875" start-local-pos="44" end-local-pos="29" name-position="0,20">
+              <points>
+                <point x="664" y="494" />
+                <point x="710" y="493.5" />
+                <point x="710" y="446" />
+                <point x="745" y="446" />
+              </points>
+            </layout>
+            <relation from="die4636c85490d457f95f2439ef070241b4050" from-iid="9b49c4637f7f4f658026cfc365c53d83" to="di742b543b49094c6db920c5eea0fbb1f11592" to-iid="db3e20444de54c6a9e48b9fde5702b3e" />
+          </item>
+          <item id="bcec91987c114a9fb237f2780a32fad4" iid="bf40f177c2c6437f961818d8af61b3b2" creation-date="08/22/2022 14:14:57" order-index="3" type="relation">
+            <layout start-role-position="34.62184,123.782" end-role-position="28.50308,-109.4828" start-multiplicity-position="141.3534,-227.2143" end-multiplicity-position="29.49512,-76.36485" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="710" y1="491" x2="745" y2="553" start-border-pos="0.377445071403768" end-border-pos="0.875" start-local-pos="70" end-local-pos="29" name-position="-65,61">
+              <points>
+                <point x="710" y="491" />
+                <point x="710" y="553" />
+                <point x="745" y="553" />
+              </points>
+            </layout>
+            <relation from="6eb36c2de3a74ec5b0149ef84d3827dd" from-iid="8a0040cb828b4dfeb2417709df3b16a9" to="di124c6d151d904cb7a9317f70c4f43fdf7306" to-iid="16e9f5a14eed43ff82696b2389032a67" />
+          </item>
+          <item id="di7e7e80c69fe24013b63426efb9c9e1fd4719" iid="3fecb14bc9f54a8b8f0a248fe32ed7e6" creation-date="08/22/2022 14:06:36" order-index="0" type="entity">
+            <layout ax="476" ay="599" awidth="188" aheight="87" x="476" y="599" width="188" height="87" />
+          </item>
+          <item id="79d9f1e3dd8840c4bfa76401ba8415f1" iid="9b8e5dc2f8194f14bbfd05d000c553ec" creation-date="08/22/2022 14:15:40" order-index="4" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="400" y1="485" x2="476" y2="642" start-border-pos="0.626666666666667" end-border-pos="0.876436781609195" start-local-pos="40" end-local-pos="43" name-position="0,20">
+              <points>
+                <point x="400" y="485" />
+                <point x="400" y="642" />
+                <point x="476" y="642" />
+              </points>
+            </layout>
+            <relation from="di98faf14e76eb47569f83bf25b0640b771925" from-iid="c5f42f5fac384a7f9e449e468cb84bd8" to="di7e7e80c69fe24013b63426efb9c9e1fd4719" to-iid="3fecb14bc9f54a8b8f0a248fe32ed7e6" />
+          </item>
+        </layer>
+      </diagram>
+      <diagram type="mobile-app" id="pe2195e97cb004281b9fed335ef333f4c_604672087" name="MobileAppDiagram1" order-index="3" overview-order-index="1" uid="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>睿 TW-TPZX15802張</author>
+          </authors>
+          <description />
+          <creation-date>08/22/2022 14:30:08</creation-date>
+          <change-date>08/22/2022 14:30:36</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="d0d7d5e7ac2f4fdea8becc415a630bfe" cid="SM001" type="ui-smartphone" name="Smartphone1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:30:11">
+            <smartphone front-camera="Cutout" front-camera-align="Center" content-align="BottomCenter" notification-bar="true" display-rounding="10" phone-rounding="20" top-bezel="10" bottom-bezel="10" notch-width="0.5" notch-height="20" cutout-offset="10" edge-size="10" />
+          </item>
+        </abstract-items>
+        <layer id="7a3052b92bdc49418139673590953263" name="Default" visible="true" enabled="true" locked="false">
+          <item id="d0d7d5e7ac2f4fdea8becc415a630bfe" iid="a2a8afe85e974578bc4f1c334bdd386f" creation-date="08/22/2022 14:30:11" order-index="0" type="ui-smartphone">
+            <layout ax="409" ay="127" awidth="300" aheight="500" x="409" y="127" width="300" height="500" />
+          </item>
+        </layer>
+      </diagram>
+      <diagram type="uml-deployment" id="p3ff8b35ea39f4aaa97cd4206517c928e_884098279" name="DeploymentDiagram1" order-index="4" overview-order-index="2" uid="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>睿 TW-TPZX15802張</author>
+          </authors>
+          <description />
+          <creation-date>08/22/2022 14:30:45</creation-date>
+          <change-date>08/22/2022 14:31:14</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items />
+        <layer id="632e184be18444b6bce7dee61b721563" name="Default" visible="true" enabled="true" locked="false" />
+      </diagram>
+      <diagram type="user-interface" id="pd3eed4eb4a0b439ba6f6525be3a26218_855818101" name="UserInterfaceDiagram1" order-index="5" overview-order-index="3" uid="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>睿 TW-TPZX15802張</author>
+          </authors>
+          <description />
+          <creation-date>08/22/2022 14:33:42</creation-date>
+          <change-date>08/22/2022 14:33:46</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items />
+        <layer id="e6c3917c55f44fd9936cc5d8cb0a74df" name="Default" visible="true" enabled="true" locked="false" />
+      </diagram>
+      <diagram type="uml-activity" id="p1a8b03557acb4c9c81505bc8b97e46fb_601554845" name="ActivityDiagram1" order-index="6" overview-order-index="4" uid="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>睿 TW-TPZX15802張</author>
+          </authors>
+          <description />
+          <creation-date>08/22/2022 14:34:39</creation-date>
+          <change-date>08/22/2022 14:35:05</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items />
+        <layer id="e35e250cb79844dd9aedc0781ec88fa7" name="Default" visible="true" enabled="true" locked="false" />
+      </diagram>
+      <diagram type="uml-activity" id="pd0940472b7874f16a1d015148ba27961_880819986" name="ActivityDiagram2" order-index="7" overview-order-index="5" uid="" auto-routed-paths="false" default-line-style="default" view-location="0,-889">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>睿 TW-TPZX15802張</author>
+          </authors>
+          <description />
+          <creation-date>08/22/2022 14:35:28</creation-date>
+          <change-date>08/22/2022 15:28:34</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items />
+        <layer id="0f150b242a924b41a3c98df5c174ffef" name="Default" visible="true" enabled="true" locked="false" />
+      </diagram>
+      <diagram type="jsd-entity-structure" id="pc5036b4fb4914f7c854e3648167cc335_588101041" name="EntityStructureDiagram1" order-index="8" overview-order-index="6" uid="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>睿 TW-TPZX15802張</author>
+          </authors>
+          <description />
+          <creation-date>08/22/2022 14:58:47</creation-date>
+          <change-date>08/22/2022 14:58:47</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items />
+        <layer id="604ae88c10ae4a1db09c5f3808ceae6e" name="Default" visible="true" enabled="true" locked="false" />
+      </diagram>
+      <diagram type="data-flow" id="pcc4e8c19ab554cccb85cc1d719cd86ca_509072630" name="DataFlowDiagram1" order-index="9" overview-order-index="7" uid="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>睿 TW-TPZX15802張</author>
+          </authors>
+          <description />
+          <creation-date>08/22/2022 14:58:54</creation-date>
+          <change-date>08/22/2022 14:59:09</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="9e8155195f6a4c2c9273203466eefa89" cid="DFE001" type="dfd-external" name="External1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:59:09" />
+        </abstract-items>
+        <layer id="29bc0a4ea8d24c16a53cef23ba4a0b3f" name="Default" visible="true" enabled="true" locked="false">
+          <item id="9e8155195f6a4c2c9273203466eefa89" iid="0816fc09f8834b60b86e11a8c1330ff1" creation-date="08/22/2022 14:59:09" order-index="0" type="entity">
+            <layout ax="321" ay="168" awidth="120" aheight="70" x="321" y="168" width="120" height="70" />
+          </item>
+        </layer>
+      </diagram>
+      <diagram type="gane-sarson-data-flow" id="p7ff3695f5a6543c4a6d531d53dc10239_621074968" name="Diagram1" order-index="10" overview-order-index="8" uid="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>睿 TW-TPZX15802張</author>
+          </authors>
+          <description />
+          <creation-date>08/22/2022 14:59:17</creation-date>
+          <change-date>08/22/2022 14:59:17</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items />
+        <layer id="99ccc0be14dc4b34ab23e34137a5caef" name="Default" visible="true" enabled="true" locked="false" />
+      </diagram>
+      <diagram type="uml-communication" id="pee7c47abf93e452b968c8dc2686f7b60_264506910" name="CommunicationDiagram1" order-index="11" overview-order-index="9" uid="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>睿 TW-TPZX15802張</author>
+          </authors>
+          <description />
+          <creation-date>08/22/2022 14:59:28</creation-date>
+          <change-date>08/22/2022 14:59:28</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items />
+        <layer id="b5ef0859d7c54487bc3716fc96c019df" name="Default" visible="true" enabled="true" locked="false" />
+      </diagram>
+      <diagram type="uml-statechart" id="paf6c4a4ced4d4dd68ba9d82269f65d04_761592350" name="StateMachineDiagram1" order-index="12" overview-order-index="10" uid="" auto-routed-paths="false" default-line-style="default" view-location="-366,-193" zoom="0.7">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>睿 TW-TPZX15802張</author>
+          </authors>
+          <description />
+          <creation-date>08/22/2022 14:59:33</creation-date>
+          <change-date>08/22/2022 15:27:40</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="2774206ce87f48e8b29b2bfa96c05f29" cid="ELEM045" type="general-transition" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:26:59" from="di8e66c66c74b4414fb31652eb8add141c6010" to="e4614a45178f4252ae519dfb58dbf6fa" visibility="package">
+            <transition guard="" behaviourExpression="" />
+          </item>
+          <item id="c0944475a895455fb95fcd7043bf6937" cid="ELEM048" type="general-transition" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:27:17" from="di77f93577e1c64e96a7746d3de11037368563" to="e4614a45178f4252ae519dfb58dbf6fa" visibility="package">
+            <transition guard="" behaviourExpression="" />
+          </item>
+          <item id="di1a8506fc7a724133940bd4ab36880d923539" cid="ELEM020" type="drawing-rounded-rect" name="RoundedRectangle1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:06:36">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;12;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="標楷體;12;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <drawing>
+              <text> 使用者眼睛抓取</text>
+            </drawing>
+            <drawing-rounded-rect radius="20,20,20,20" />
+          </item>
+          <item id="di3ce2e3e8c5034a3ba21c0c04b0ec18943539" cid="ELEM023" type="universal-connector" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:57:21" from="dia4c3edb4937c4709a004b4b53bb0b9423539" to="di1a8506fc7a724133940bd4ab36880d923539">
+            <connector end-cap="arrow" />
+          </item>
+          <item id="f40bf985cd044c9e9a542160dd5086b0" cid="FS001" type="final-state" name="結束閱讀" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:16:15">
+            <state composite="false" orthogonal="false" simple="false" submachine-state="false">
+              <state-invariant />
+              <actions />
+            </state>
+          </item>
+          <item id="77f5455720ae4483b57e713b8ddcaa76" cid="CH003" type="choice" name="抓取是否成功" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:04:18">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;12;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+          </item>
+          <item id="5947af32e2d54fd68b1602a3060d8ea9" cid="TR003" type="transition" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:24:53" from="di6a93125fec1c4430b14e05256b00da5e3178" to="f40bf985cd044c9e9a542160dd5086b0" visibility="package">
+            <transition guard="" behaviourExpression="" />
+            <protocol-transition pre-condition="" post-condition="" />
+          </item>
+          <item id="d9cf6ba955d84690b3f5909c7599368e" cid="ELEM025" type="general-transition" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:09:05" from="di1a8506fc7a724133940bd4ab36880d923539" to="77f5455720ae4483b57e713b8ddcaa76" visibility="package">
+            <transition guard="" behaviourExpression="" />
+          </item>
+          <item id="dibf1b097679f54741b779379a589d659a3539" cid="ELEM018" type="drawing-rounded-rect" name="RoundedRectangle1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:06:36">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <drawing>
+              <text>匯入文章</text>
+            </drawing>
+            <drawing-rounded-rect radius="20,20,20,20" />
+          </item>
+          <item id="f765c720168147209370d3fde8e11e8b" cid="ELEM036" type="general-transition" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:15:57" from="e259d0d6016d49c5ae2ddc5cdbea2f2c" to="di7ccdfae5963b4f22b7abd1bc10b7bf123539" visibility="package">
+            <transition guard="" behaviourExpression="" />
+          </item>
+          <item id="2d87cadde2e94026a0784858b5a51265" cid="ELEM049" type="general-transition" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:27:40" from="e4614a45178f4252ae519dfb58dbf6fa" to="di6a93125fec1c4430b14e05256b00da5e3178" visibility="package">
+            <transition guard="" behaviourExpression="" />
+          </item>
+          <item id="di86d7c2d9260841d6af79c873b089e29a3539" cid="ELEM022" type="universal-connector" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:56:58" from="dibf1b097679f54741b779379a589d659a3539" to="dia4c3edb4937c4709a004b4b53bb0b9423539">
+            <connector end-cap="arrow" />
+          </item>
+          <item id="di3554c6c0ca6743769c5251ef1b86d4579956" cid="ELEM031" type="drawing-rounded-rect" name="RoundedRectangle1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:06:36">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <drawing>
+              <text>跟隨標記進行閱讀</text>
+            </drawing>
+            <drawing-rounded-rect radius="20,20,20,20" />
+          </item>
+          <item id="di6a93125fec1c4430b14e05256b00da5e3178" cid="ELEM030" type="drawing-rounded-rect" name="RoundedRectangle1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:06:36">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <drawing>
+              <text>統計專注程度</text>
+            </drawing>
+            <drawing-rounded-rect radius="20,20,20,20" />
+          </item>
+          <item id="e4614a45178f4252ae519dfb58dbf6fa" cid="JS001" type="join-state" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:26:55" />
+          <item id="d1ebda3fa4c1461b80c98b6d292c7fb6" cid="ELEM042" type="general-transition" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:25:53" from="di8e66c66c74b4414fb31652eb8add141c6010" to="di1a8506fc7a724133940bd4ab36880d923539" visibility="package">
+            <transition guard="" behaviourExpression="">
+              <trigger>否</trigger>
+            </transition>
+          </item>
+          <item id="di77f93577e1c64e96a7746d3de11037368563" cid="ELEM028" type="drawing-rounded-rect" name="RoundedRectangle1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:06:36">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <drawing>
+              <text>點選圖片輔助</text>
+            </drawing>
+            <drawing-rounded-rect radius="20,20,20,20" />
+          </item>
+          <item id="di8e66c66c74b4414fb31652eb8add141c6010" cid="CH006" type="choice" name="眼鏡是否注視平板" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:04:18" visibility="undefined">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;12;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+          </item>
+          <item id="d2f91e232e444a0882b8c5b02ee34bfe" cid="FS002" type="fork-state" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:25:19" />
+          <item id="35dd1f7bd8b2433580f5fcbdf535597d" cid="ELEM026" type="general-transition" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:09:08" from="77f5455720ae4483b57e713b8ddcaa76" to="di1f1c1da7558f40aab699f40a6d6fe9e37853" visibility="package">
+            <transition guard="" behaviourExpression="">
+              <trigger>是</trigger>
+            </transition>
+          </item>
+          <item id="di7ccdfae5963b4f22b7abd1bc10b7bf123539" cid="ELEM017" type="drawing-rounded-rect" name="RoundedRectangle1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:06:36">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <drawing>
+              <text>使用者登入</text>
+            </drawing>
+            <drawing-rounded-rect radius="20,20,20,20" />
+          </item>
+          <item id="di162e7fb5729a431ebb9f5a2f0fd4ac153539" cid="ELEM021" type="universal-connector" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:56:54" from="di7ccdfae5963b4f22b7abd1bc10b7bf123539" to="dia4c3edb4937c4709a004b4b53bb0b9423539">
+            <connector end-cap="arrow" />
+          </item>
+          <item id="f0c6e88c0ec347eb968e755d1544e636" cid="ELEM024" type="general-transition" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:08:36" from="77f5455720ae4483b57e713b8ddcaa76" to="di1a8506fc7a724133940bd4ab36880d923539" visibility="package">
+            <transition guard="" behaviourExpression="">
+              <trigger>否</trigger>
+            </transition>
+          </item>
+          <item id="di1f1c1da7558f40aab699f40a6d6fe9e37853" cid="ELEM027" type="drawing-rounded-rect" name="RoundedRectangle1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:06:36">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <drawing>
+              <text>開始閱讀</text>
+            </drawing>
+            <drawing-rounded-rect radius="20,20,20,20" />
+          </item>
+          <item id="393df6ab07af49388de2dca19f84adea" cid="ELEM040" type="general-transition" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:25:44" from="d2f91e232e444a0882b8c5b02ee34bfe" to="di3554c6c0ca6743769c5251ef1b86d4579956" visibility="package">
+            <transition guard="" behaviourExpression="" />
+          </item>
+          <item id="e16b79013522437bae1f9800ca56b839" cid="ELEM038" type="general-transition" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:24:37" from="di3554c6c0ca6743769c5251ef1b86d4579956" to="di8e66c66c74b4414fb31652eb8add141c6010" visibility="package">
+            <transition guard="" behaviourExpression="" />
+          </item>
+          <item id="a0925ac156f74f5da15fa03a2f7e3ae7" cid="ELEM041" type="general-transition" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:25:48" from="d2f91e232e444a0882b8c5b02ee34bfe" to="di77f93577e1c64e96a7746d3de11037368563" visibility="package">
+            <transition guard="" behaviourExpression="" />
+          </item>
+          <item id="dia4c3edb4937c4709a004b4b53bb0b9423539" cid="ELEM019" type="drawing-rounded-rect" name="RoundedRectangle1" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:06:36">
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="標楷體;14;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="solid" colors="#FFF2F2F2,#FFF2F2F2" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <drawing>
+              <text>選擇文章閱讀</text>
+            </drawing>
+            <drawing-rounded-rect radius="20,20,20,20" />
+          </item>
+          <item id="ec109256b1df481e94acf8857b43d3b6" cid="ELEM039" type="general-transition" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:25:22" from="di1f1c1da7558f40aab699f40a6d6fe9e37853" to="d2f91e232e444a0882b8c5b02ee34bfe" visibility="package">
+            <transition guard="" behaviourExpression="" />
+          </item>
+          <item id="e259d0d6016d49c5ae2ddc5cdbea2f2c" cid="IS001" type="initial-state" name="開始程式" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 15:15:53" />
+          <item id="di7b58cc233d33493a81f7c93950dd07b33539" cid="ELEM013" type="universal-connector" name="" style-class="" change-tracking-state="added" creator="" creation-date="08/22/2022 14:56:50" from="di7ccdfae5963b4f22b7abd1bc10b7bf123539" to="dibf1b097679f54741b779379a589d659a3539">
+            <connector end-cap="arrow" />
+          </item>
+        </abstract-items>
+        <layer id="57b41956c4d74cfe9568922f0f03e9de" name="Default" visible="true" enabled="true" locked="false">
+          <item id="di7ccdfae5963b4f22b7abd1bc10b7bf123539" iid="ffa10d905309447bb45d70d127c41979" creation-date="08/22/2022 14:06:36" order-index="0" type="entity">
+            <layout ax="656.3196" ay="38.94202" awidth="143" aheight="61" x="656" y="38" width="143" height="61" rotation-center="22.5,13" />
+          </item>
+          <item id="dibf1b097679f54741b779379a589d659a3539" iid="42d19a0d5a974885af91b1e90cddfc71" creation-date="08/22/2022 14:06:36" order-index="0" type="entity">
+            <layout ax="558.4796" ay="153.9536" awidth="143" aheight="61" x="558" y="153" width="143" height="61" rotation-center="22.5,13" />
+          </item>
+          <item id="dia4c3edb4937c4709a004b4b53bb0b9423539" iid="5b95fb583e74458eb581585866675e20" creation-date="08/22/2022 14:06:36" order-index="0" type="entity">
+            <layout ax="656.5175" ay="270.1552" awidth="143" aheight="61" x="656" y="269" width="143" height="61" rotation-center="22.5,13" />
+          </item>
+          <item id="di7b58cc233d33493a81f7c93950dd07b33539" iid="922399a1d42c4f178bdced2fe8cfbf80" creation-date="08/22/2022 14:56:50" order-index="1" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="728" y1="100" x2="630" y2="154" start-border-pos="0.624125874125874" end-border-pos="0.125874125874126" start-local-pos="72" end-local-pos="72" name-position="0,20">
+              <points>
+                <point x="728" y="100" />
+                <point x="630" y="154" />
+              </points>
+            </layout>
+            <relation from="di7ccdfae5963b4f22b7abd1bc10b7bf123539" from-iid="ffa10d905309447bb45d70d127c41979" to="dibf1b097679f54741b779379a589d659a3539" to-iid="42d19a0d5a974885af91b1e90cddfc71" />
+          </item>
+          <item id="di162e7fb5729a431ebb9f5a2f0fd4ac153539" iid="839e58b298ca4fb4ba19eeae205ffe0b" creation-date="08/22/2022 14:56:54" order-index="2" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="728" y1="100" x2="729" y2="270" start-border-pos="0.624125874125874" end-border-pos="0.125874125874126" start-local-pos="72" end-local-pos="72" name-position="0,20">
+              <points>
+                <point x="728" y="100" />
+                <point x="729" y="270" />
+              </points>
+            </layout>
+            <relation from="di7ccdfae5963b4f22b7abd1bc10b7bf123539" from-iid="ffa10d905309447bb45d70d127c41979" to="dia4c3edb4937c4709a004b4b53bb0b9423539" to-iid="5b95fb583e74458eb581585866675e20" />
+          </item>
+          <item id="di86d7c2d9260841d6af79c873b089e29a3539" iid="d0a1369233394d12a1c693b7c01044cf" creation-date="08/22/2022 14:56:58" order-index="3" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="630" y1="215" x2="729" y2="270" start-border-pos="0.624125874125874" end-border-pos="0.125874125874126" start-local-pos="72" end-local-pos="72" name-position="0,20">
+              <points>
+                <point x="630" y="215" />
+                <point x="729" y="270" />
+              </points>
+            </layout>
+            <relation from="dibf1b097679f54741b779379a589d659a3539" from-iid="42d19a0d5a974885af91b1e90cddfc71" to="dia4c3edb4937c4709a004b4b53bb0b9423539" to-iid="5b95fb583e74458eb581585866675e20" />
+          </item>
+          <item id="di1a8506fc7a724133940bd4ab36880d923539" iid="81bff650b71544619dff56706d6f3aa5" creation-date="08/22/2022 14:06:36" order-index="0" type="entity">
+            <layout ax="656.6867" ay="386.2863" awidth="143" aheight="61" x="656" y="385" width="143" height="61" rotation-center="22.5,13" />
+          </item>
+          <item id="di3ce2e3e8c5034a3ba21c0c04b0ec18943539" iid="2e1b9da04bbe49608cc8da2749325f8e" creation-date="08/22/2022 14:57:21" order-index="4" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="729" y1="331" x2="729" y2="386" start-border-pos="0.624125874125874" end-border-pos="0.125874125874126" start-local-pos="72" end-local-pos="72" name-position="0,20">
+              <points>
+                <point x="729" y="331" />
+                <point x="729" y="386" />
+              </points>
+            </layout>
+            <relation from="dia4c3edb4937c4709a004b4b53bb0b9423539" from-iid="5b95fb583e74458eb581585866675e20" to="di1a8506fc7a724133940bd4ab36880d923539" to-iid="81bff650b71544619dff56706d6f3aa5" />
+          </item>
+          <item id="77f5455720ae4483b57e713b8ddcaa76" iid="3b3bf2b68eea4a7abe5e1b506b6a750b" creation-date="08/22/2022 15:04:18" order-index="5" type="entity">
+            <layout name-position="2,53.82617" auto-anchor="true" label-attached="false" ax="641.788" ay="485.3662" awidth="173.25" aheight="81" x="640.875" y="484" width="173.25" height="81" rotation-center="-6.375,10" />
+          </item>
+          <item id="f0c6e88c0ec347eb968e755d1544e636" iid="966ce13f05614f6b9be634fb15821cd8" creation-date="08/22/2022 15:08:36" order-index="6" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="813" y1="525" x2="800" y2="417" start-border-pos="0.373456790123457" end-border-pos="0.377049177885056" start-local-pos="40" end-local-pos="31" name-position="30,9">
+              <points>
+                <point x="813" y="525" />
+                <point x="856" y="524" />
+                <point x="856" y="416" />
+                <point x="800" y="417" />
+              </points>
+            </layout>
+            <relation from="77f5455720ae4483b57e713b8ddcaa76" from-iid="3b3bf2b68eea4a7abe5e1b506b6a750b" to="di1a8506fc7a724133940bd4ab36880d923539" to-iid="81bff650b71544619dff56706d6f3aa5" />
+          </item>
+          <item id="d9cf6ba955d84690b3f5909c7599368e" iid="27e22f8df853428eabab0b6201572e65" creation-date="08/22/2022 15:09:05" order-index="7" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="729" y1="447" x2="728" y2="485" start-border-pos="0.624125874125874" end-border-pos="0.124278499278499" start-local-pos="72" end-local-pos="86.125" name-position="0,20">
+              <points>
+                <point x="729" y="447" />
+                <point x="728" y="485" />
+              </points>
+            </layout>
+            <relation from="di1a8506fc7a724133940bd4ab36880d923539" from-iid="81bff650b71544619dff56706d6f3aa5" to="77f5455720ae4483b57e713b8ddcaa76" to-iid="3b3bf2b68eea4a7abe5e1b506b6a750b" />
+          </item>
+          <item id="35dd1f7bd8b2433580f5fcbdf535597d" iid="53e8f9ea21c643a09745bb8097a1a431" creation-date="08/22/2022 15:09:08" order-index="8" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="729" y1="566" x2="729" y2="624" start-border-pos="0.624278499278499" end-border-pos="0.125874131917953" start-local-pos="87.125" end-local-pos="72" name-position="21,-2" name-width="54">
+              <points>
+                <point x="729" y="566" />
+                <point x="729" y="624" />
+              </points>
+            </layout>
+            <relation from="77f5455720ae4483b57e713b8ddcaa76" from-iid="3b3bf2b68eea4a7abe5e1b506b6a750b" to="di1f1c1da7558f40aab699f40a6d6fe9e37853" to-iid="3e1da491db484da0befe1368b9484872" />
+          </item>
+          <item id="di1f1c1da7558f40aab699f40a6d6fe9e37853" iid="3e1da491db484da0befe1368b9484872" creation-date="08/22/2022 14:06:36" order-index="0" type="entity">
+            <layout ax="657.3472" ay="623.5349" awidth="143" aheight="61" x="656" y="622" width="143" height="61" rotation-center="22.5,13" />
+          </item>
+          <item id="di6a93125fec1c4430b14e05256b00da5e3178" iid="58a84a8101544b7fab1348a1c71d7cca" creation-date="08/22/2022 14:06:36" order-index="0" type="entity">
+            <layout ax="657.3472" ay="1059.285" awidth="143" aheight="61" x="0" y="44" width="0" height="0" rotation-center="22.5,13" />
+          </item>
+          <item id="e259d0d6016d49c5ae2ddc5cdbea2f2c" iid="b8b923b588bf4ad4aed6344308fa4e11" creation-date="08/22/2022 15:15:53" order-index="13" type="entity">
+            <layout name-position="-12,-2.586914" name-anchor="left" auto-anchor="true" label-attached="false" ax="715.2385" ay="-27.57996" awidth="25" aheight="25" x="713" y="-38" width="25" height="25" />
+          </item>
+          <item id="f765c720168147209370d3fde8e11e8b" iid="4d42fdd3685347a2ba3a86bfff0e8741" creation-date="08/22/2022 15:15:57" order-index="14" type="relation">
+            <layout line-style="oblique" lock-end-point="true" lock-to-fields="false" auto-path="" x1="728" y1="-3" x2="728" y2="39" start-border-pos="0.622384643554687" end-border-pos="0.125874125874126" end-local-pos="72" name-position="0,20">
+              <points>
+                <point x="728" y="-3" />
+                <point x="728" y="39" />
+              </points>
+            </layout>
+            <relation from="e259d0d6016d49c5ae2ddc5cdbea2f2c" from-iid="b8b923b588bf4ad4aed6344308fa4e11" to="di7ccdfae5963b4f22b7abd1bc10b7bf123539" to-iid="ffa10d905309447bb45d70d127c41979" />
+          </item>
+          <item id="f40bf985cd044c9e9a542160dd5086b0" iid="afd26dfc71b94cba91d881ebe9e00384" creation-date="08/22/2022 15:16:15" order-index="15" type="entity">
+            <layout name-position="0,10" name-anchor="bottom" auto-anchor="true" label-attached="false" ax="716.7758" ay="1163.993" awidth="25" aheight="25" x="713.2778" y="1165" width="25" height="25" expanded="716.7758,1119.993,25,25" collapsed="0,0,0,0" />
+          </item>
+          <item id="5947af32e2d54fd68b1602a3060d8ea9" iid="74373032eddc4b2fad02f915bab568b7" creation-date="08/22/2022 15:24:53" order-index="18" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-to-fields="false" auto-path="" x1="729" y1="1120" x2="729" y2="1164" start-border-pos="0.624125874125874" end-border-pos="0.122242431640625" start-local-pos="72" name-position="0,20">
+              <points>
+                <point x="729" y="1120" />
+                <point x="729" y="1164" />
+              </points>
+            </layout>
+            <relation from="di6a93125fec1c4430b14e05256b00da5e3178" from-iid="58a84a8101544b7fab1348a1c71d7cca" to="f40bf985cd044c9e9a542160dd5086b0" to-iid="afd26dfc71b94cba91d881ebe9e00384" />
+          </item>
+          <item id="e16b79013522437bae1f9800ca56b839" iid="bffb15d84ab1440d99435410dc3eed81" creation-date="08/22/2022 15:24:37" order-index="17" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="660" y1="830" x2="660" y2="875" start-border-pos="0.624125874125874" end-border-pos="0.124277456647399" start-local-pos="72" end-local-pos="86" name-position="0,20">
+              <points>
+                <point x="660" y="830" />
+                <point x="660" y="875" />
+              </points>
+            </layout>
+            <relation from="di3554c6c0ca6743769c5251ef1b86d4579956" from-iid="ed33d5a9435542ca83678373dbc98593" to="di8e66c66c74b4414fb31652eb8add141c6010" to-iid="7cff1faf24144d1aa38d164a8f0ed687" />
+          </item>
+          <item id="di3554c6c0ca6743769c5251ef1b86d4579956" iid="ed33d5a9435542ca83678373dbc98593" creation-date="08/22/2022 14:06:36" order-index="0" type="entity">
+            <layout ax="588.4679" ay="769.3224" awidth="143" aheight="61" x="3.986389" y="-48.83557" width="0" height="0" rotation-center="22.5,13" />
+          </item>
+          <item id="di8e66c66c74b4414fb31652eb8add141c6010" iid="7cff1faf24144d1aa38d164a8f0ed687" creation-date="08/22/2022 15:04:18" order-index="5" type="entity">
+            <layout name-position="2,53.82617" auto-anchor="true" label-attached="false" ax="573.8361" ay="874.9682" awidth="173" aheight="81" x="571.7133" y="874.1644" width="173.25" height="81" rotation-center="-6.375,10" />
+          </item>
+          <item id="di77f93577e1c64e96a7746d3de11037368563" iid="4b272359a4fd4a8498fcfdf3afab8a13" creation-date="08/22/2022 14:06:36" order-index="0" type="entity">
+            <layout ax="746.6136" ay="770.2477" awidth="143" aheight="61" x="746.6136" y="770.2477" width="143" height="66" rotation-center="22.5,13" />
+          </item>
+          <item id="d2f91e232e444a0882b8c5b02ee34bfe" iid="253adc5a23ed43c28576dfe6e7106f5a" creation-date="08/22/2022 15:25:19" order-index="19" type="entity">
+            <layout name-position="0,10" name-anchor="bottom" auto-anchor="true" label-attached="false" ax="602.7385" ay="712" awidth="250" aheight="10" x="602.7385" y="712" width="250" height="10" />
+          </item>
+          <item id="ec109256b1df481e94acf8857b43d3b6" iid="26663f3ba6cb428d930e2e871162f690" creation-date="08/22/2022 15:25:22" order-index="20" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="729" y1="685" x2="728" y2="712" start-border-pos="0.625565428833861" end-border-pos="0.125340881347656" name-position="0,20">
+              <points>
+                <point x="729" y="685" />
+                <point x="728" y="712" />
+              </points>
+            </layout>
+            <relation from="di1f1c1da7558f40aab699f40a6d6fe9e37853" from-iid="3e1da491db484da0befe1368b9484872" to="d2f91e232e444a0882b8c5b02ee34bfe" to-iid="253adc5a23ed43c28576dfe6e7106f5a" />
+          </item>
+          <item id="393df6ab07af49388de2dca19f84adea" iid="a1cfe3cb49b440c096970328cdceef69" creation-date="08/22/2022 15:25:44" order-index="21" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="728" y1="722" x2="660" y2="769" start-border-pos="0.624738464355469" end-border-pos="0.125056126734594" start-local-pos="125.2615" end-local-pos="71.5321" name-position="0,20">
+              <points>
+                <point x="728" y="722" />
+                <point x="660" y="769" />
+              </points>
+            </layout>
+            <relation from="d2f91e232e444a0882b8c5b02ee34bfe" from-iid="253adc5a23ed43c28576dfe6e7106f5a" to="di3554c6c0ca6743769c5251ef1b86d4579956" to-iid="ed33d5a9435542ca83678373dbc98593" />
+          </item>
+          <item id="a0925ac156f74f5da15fa03a2f7e3ae7" iid="763d04f5b1df43f99435f2730e22fa09" creation-date="08/22/2022 15:25:48" order-index="22" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="728" y1="722" x2="818" y2="770" start-border-pos="0.624738464355469" end-border-pos="0.124801315627732" start-local-pos="125.2615" end-local-pos="71.38635" name-position="0,20">
+              <points>
+                <point x="728" y="722" />
+                <point x="818" y="770" />
+              </points>
+            </layout>
+            <relation from="d2f91e232e444a0882b8c5b02ee34bfe" from-iid="253adc5a23ed43c28576dfe6e7106f5a" to="di77f93577e1c64e96a7746d3de11037368563" to-iid="4b272359a4fd4a8498fcfdf3afab8a13" />
+          </item>
+          <item id="d1ebda3fa4c1461b80c98b6d292c7fb6" iid="8d279d28e9ec4eba955575d8aa30b9e8" creation-date="08/22/2022 15:25:53" order-index="23" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="574" y1="915" x2="657" y2="417" start-border-pos="0.876445063838252" end-border-pos="0.874123995421363" start-local-pos="40.0318" end-local-pos="30.71375" name-position="23,20">
+              <points>
+                <point x="574" y="915" />
+                <point x="522" y="915" />
+                <point x="520.8361" y="666" />
+                <point x="522" y="418" />
+                <point x="657" y="417" />
+              </points>
+            </layout>
+            <relation from="di8e66c66c74b4414fb31652eb8add141c6010" from-iid="7cff1faf24144d1aa38d164a8f0ed687" to="di1a8506fc7a724133940bd4ab36880d923539" to-iid="81bff650b71544619dff56706d6f3aa5" />
+          </item>
+          <item id="e4614a45178f4252ae519dfb58dbf6fa" iid="bc924809b21745a5845ce7019041cdae" creation-date="08/22/2022 15:26:55" order-index="24" type="entity">
+            <layout name-position="0,10" name-anchor="bottom" auto-anchor="true" label-attached="false" ax="602.8196" ay="994.6887" awidth="249.9189" aheight="10" x="608" y="995" width="250" height="10" />
+          </item>
+          <item id="2774206ce87f48e8b29b2bfa96c05f29" iid="211da990f89642e791fa319761d2e748" creation-date="08/22/2022 15:26:59" order-index="25" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="660" y1="955" x2="728" y2="995" start-border-pos="0.625485635217215" end-border-pos="0.125221049505565" start-local-pos="86.16394" end-local-pos="125.1804" name-position="0,20">
+              <points>
+                <point x="660" y="955" />
+                <point x="728" y="995" />
+              </points>
+            </layout>
+            <relation from="di8e66c66c74b4414fb31652eb8add141c6010" from-iid="7cff1faf24144d1aa38d164a8f0ed687" to="e4614a45178f4252ae519dfb58dbf6fa" to-iid="bc924809b21745a5845ce7019041cdae" />
+          </item>
+          <item id="c0944475a895455fb95fcd7043bf6937" iid="155ce154966b4607af191efdf74549bf" creation-date="08/22/2022 15:27:17" order-index="26" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="818" y1="831" x2="728" y2="995" start-border-pos="0.625198684372268" end-border-pos="0.125221049505565" start-local-pos="71.38635" end-local-pos="125.1804" name-position="0,20">
+              <points>
+                <point x="818" y="831" />
+                <point x="745.8196" y="964" />
+                <point x="728" y="995" />
+              </points>
+            </layout>
+            <relation from="di77f93577e1c64e96a7746d3de11037368563" from-iid="4b272359a4fd4a8498fcfdf3afab8a13" to="e4614a45178f4252ae519dfb58dbf6fa" to-iid="bc924809b21745a5845ce7019041cdae" />
+          </item>
+          <item id="2d87cadde2e94026a0784858b5a51265" iid="a63be18a09b04045a5a0726b7bfceb34" creation-date="08/22/2022 15:27:40" order-index="27" type="relation">
+            <layout line-style="oblique" lock-end-point="true" lock-to-fields="false" auto-path="" x1="728" y1="1005" x2="729" y2="1059" start-border-pos="0.624711118426853" end-border-pos="0.125267082161003" end-local-pos="71.65277" name-position="0,20">
+              <points>
+                <point x="728" y="1005" />
+                <point x="729" y="1059" />
+              </points>
+            </layout>
+            <relation from="e4614a45178f4252ae519dfb58dbf6fa" from-iid="bc924809b21745a5845ce7019041cdae" to="di6a93125fec1c4430b14e05256b00da5e3178" to-iid="58a84a8101544b7fab1348a1c71d7cca" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>

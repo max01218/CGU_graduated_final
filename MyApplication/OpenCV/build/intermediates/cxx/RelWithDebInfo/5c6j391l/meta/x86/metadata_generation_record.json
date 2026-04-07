@@ -1,0 +1,184 @@
+[
+  {
+    "level_": 0,
+    "message_": "Start JSON generation. Platform version: 21 min SDK version: x86",
+    "file_": "/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/libcxx_helper/CMakeLists.txt",
+    "tag_": "release|x86",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -658767804
+  },
+  {
+    "level_": 0,
+    "message_": "rebuilding JSON /Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/.cxx/RelWithDebInfo/5c6j391l/x86/android_gradle_build.json due to:",
+    "file_": "/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/libcxx_helper/CMakeLists.txt",
+    "tag_": "release|x86",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 1081247222
+  },
+  {
+    "level_": 0,
+    "message_": "- expected json /Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/.cxx/RelWithDebInfo/5c6j391l/x86/android_gradle_build.json file is not present, will remove stale json folder",
+    "file_": "/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/libcxx_helper/CMakeLists.txt",
+    "tag_": "release|x86",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -216292870
+  },
+  {
+    "level_": 0,
+    "message_": "- missing previous command file /Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/.cxx/RelWithDebInfo/5c6j391l/x86/metadata_generation_command.txt, will remove stale json folder",
+    "file_": "/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/libcxx_helper/CMakeLists.txt",
+    "tag_": "release|x86",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -1608930856
+  },
+  {
+    "level_": 0,
+    "message_": "- command changed from previous, will remove stale json folder",
+    "file_": "/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/libcxx_helper/CMakeLists.txt",
+    "tag_": "release|x86",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 1802361824
+  },
+  {
+    "level_": 0,
+    "message_": "removing stale contents from \u0027/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/.cxx/RelWithDebInfo/5c6j391l/x86\u0027",
+    "file_": "/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/libcxx_helper/CMakeLists.txt",
+    "tag_": "release|x86",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -615668589
+  },
+  {
+    "level_": 0,
+    "message_": "created folder \u0027/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/.cxx/RelWithDebInfo/5c6j391l/x86\u0027",
+    "file_": "/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/libcxx_helper/CMakeLists.txt",
+    "tag_": "release|x86",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -1597381473
+  },
+  {
+    "level_": 0,
+    "message_": "executing cmake Executable : /Users/chichi/Library/Android/sdk/cmake/3.18.1/bin/cmake\narguments : \n-H/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/libcxx_helper\n-DCMAKE_SYSTEM_NAME\u003dAndroid\n-DCMAKE_EXPORT_COMPILE_COMMANDS\u003dON\n-DCMAKE_SYSTEM_VERSION\u003d21\n-DANDROID_PLATFORM\u003dandroid-21\n-DANDROID_ABI\u003dx86\n-DCMAKE_ANDROID_ARCH_ABI\u003dx86\n-DANDROID_NDK\u003d/Users/chichi/Library/Android/sdk/ndk/21.4.7075529\n-DCMAKE_ANDROID_NDK\u003d/Users/chichi/Library/Android/sdk/ndk/21.4.7075529\n-DCMAKE_TOOLCHAIN_FILE\u003d/Users/chichi/Library/Android/sdk/ndk/21.4.7075529/build/cmake/android.toolchain.cmake\n-DCMAKE_MAKE_PROGRAM\u003d/Users/chichi/Library/Android/sdk/cmake/3.18.1/bin/ninja\n-DCMAKE_LIBRARY_OUTPUT_DIRECTORY\u003d/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/build/intermediates/cxx/RelWithDebInfo/5c6j391l/obj/x86\n-DCMAKE_RUNTIME_OUTPUT_DIRECTORY\u003d/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/build/intermediates/cxx/RelWithDebInfo/5c6j391l/obj/x86\n-DCMAKE_BUILD_TYPE\u003dRelWithDebInfo\n-B/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/.cxx/RelWithDebInfo/5c6j391l/x86\n-GNinja\n-DANDROID_STL\u003dc++_shared\njvmArgs : \n\n",
+    "file_": "/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/libcxx_helper/CMakeLists.txt",
+    "tag_": "release|x86",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -483201158
+  },
+  {
+    "level_": 0,
+    "message_": "Executable : /Users/chichi/Library/Android/sdk/cmake/3.18.1/bin/cmake\narguments : \n-H/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/libcxx_helper\n-DCMAKE_SYSTEM_NAME\u003dAndroid\n-DCMAKE_EXPORT_COMPILE_COMMANDS\u003dON\n-DCMAKE_SYSTEM_VERSION\u003d21\n-DANDROID_PLATFORM\u003dandroid-21\n-DANDROID_ABI\u003dx86\n-DCMAKE_ANDROID_ARCH_ABI\u003dx86\n-DANDROID_NDK\u003d/Users/chichi/Library/Android/sdk/ndk/21.4.7075529\n-DCMAKE_ANDROID_NDK\u003d/Users/chichi/Library/Android/sdk/ndk/21.4.7075529\n-DCMAKE_TOOLCHAIN_FILE\u003d/Users/chichi/Library/Android/sdk/ndk/21.4.7075529/build/cmake/android.toolchain.cmake\n-DCMAKE_MAKE_PROGRAM\u003d/Users/chichi/Library/Android/sdk/cmake/3.18.1/bin/ninja\n-DCMAKE_LIBRARY_OUTPUT_DIRECTORY\u003d/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/build/intermediates/cxx/RelWithDebInfo/5c6j391l/obj/x86\n-DCMAKE_RUNTIME_OUTPUT_DIRECTORY\u003d/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/build/intermediates/cxx/RelWithDebInfo/5c6j391l/obj/x86\n-DCMAKE_BUILD_TYPE\u003dRelWithDebInfo\n-B/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/.cxx/RelWithDebInfo/5c6j391l/x86\n-GNinja\n-DANDROID_STL\u003dc++_shared\njvmArgs : \n\n",
+    "file_": "/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/libcxx_helper/CMakeLists.txt",
+    "tag_": "release|x86",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -921818405
+  },
+  {
+    "level_": 0,
+    "message_": "Exiting generation of /Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/.cxx/RelWithDebInfo/5c6j391l/x86/compile_commands.json.bin normally",
+    "file_": "/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/libcxx_helper/CMakeLists.txt",
+    "tag_": "release|x86",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -281950876
+  },
+  {
+    "level_": 0,
+    "message_": "done executing cmake",
+    "file_": "/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/libcxx_helper/CMakeLists.txt",
+    "tag_": "release|x86",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 1490015573
+  },
+  {
+    "level_": 0,
+    "message_": "write command file /Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/.cxx/RelWithDebInfo/5c6j391l/x86/metadata_generation_command.txt",
+    "file_": "/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/libcxx_helper/CMakeLists.txt",
+    "tag_": "release|x86",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -351183254
+  },
+  {
+    "level_": 0,
+    "message_": "JSON generation completed without problems",
+    "file_": "/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/libcxx_helper/CMakeLists.txt",
+    "tag_": "release|x86",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -866878639
+  }
+]

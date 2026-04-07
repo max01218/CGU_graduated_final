@@ -1,0 +1,1 @@
+/Users/chichi/AndroidStudioProjects/MyApplication/OpenCV/build/intermediates/cxx/RelWithDebInfo/5c6j391l/obj/x86_64
