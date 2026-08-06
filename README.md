@@ -1,50 +1,47 @@
-# Gaze-Tracking Reading Assistant
+# Gaze-Tracking Reading Assistance System
 
-> 狀態：大學畢業專題封存。Repository 保留 Android 應用、眼動追蹤實驗、伺服器與早期測試程式，方便回顧完整開發歷程。
+This repository contains my undergraduate capstone project at Chang Gung University. Our team developed an Android reading assistant that estimates where a user is looking and uses the result to support reading interaction. The project received **Second Place in the Information Application category at IISI 2022**.
 
-這個專題嘗試利用手機／相機影像估計使用者的視線，並把結果應用在閱讀輔助情境。內容橫跨 Android、OpenCV、C／C++、PHP 與網路通訊，因此它不是單一小程式，而是一組不同階段的原型。
+## What the system does
 
-## 給完全新手的理解方式
+The Android application captures facial and eye-region images through the front camera. The images are processed to estimate the user's gaze position, and the reading interface uses that position to highlight content or provide a visual prompt.
 
-可以把整套系統想成四個部分：
+The complete prototype includes several parts:
 
-1. **相機輸入**：取得臉部與眼睛影像。
-2. **影像處理／視線估計**：使用 OpenCV 或相關模型找出臉、眼睛與可能的注視方向。
-3. **Android 閱讀介面**：在手機上顯示內容並接收估計結果。
-4. **伺服器與資料交換**：早期 C／C++、PHP 或 socket 程式負責傳送與保存資料。
+- An Android application for camera capture, reading content and user interaction.
+- Face and eye-region processing using OpenCV and LBP-based detection.
+- Gaze-estimation experiments based on Caffe and iTracker-related research.
+- UDP communication between the mobile application and the processing service.
+- A thread-pool design for handling image transmission and processing without blocking the user interface.
 
-## 技術分類
+## My contribution
 
-| 類別 | 主要技術 | 用途 |
-|---|---|---|
-| 行動應用 | Java／Android | 相機、畫面與使用者互動 |
-| 電腦視覺 | OpenCV、C++ | 影像處理與追蹤實驗 |
-| 網路程式 | C／C++ socket | client/server 原型 |
-| 網頁後端 | PHP | 早期資料接收或測試端點 |
-| 文件／SDK | OpenCV 文件與範例 | 開發時的參考資源 |
+I worked on integrating the camera pipeline, gaze-estimation workflow and reading interface. A major part of the project was connecting components written with different technologies and keeping the application responsive while image frames were being transmitted and processed.
 
-## 閱讀 repository 的建議順序
+## Technical flow
 
-1. 先找 Android 專案中的 `AndroidManifest.xml`，理解應用需要哪些權限與 Activity。
-2. 再看主要 Activity，確認相機、UI 與 OpenCV 的初始化方式。
-3. 尋找臉部／眼睛偵測與座標計算函式，追蹤一張影像如何變成視線結果。
-4. 最後閱讀根目錄的 server、client 與 PHP 檔，理解不同原型如何交換資料。
+```text
+Front camera
+    → face and eye-region extraction
+    → gaze estimation
+    → screen coordinate
+    → reading highlight or visual reminder
+```
 
-## 建置前的重要提醒
+## Technology
 
-- 這是歷史專案，Android Gradle、Java、NDK 與 OpenCV 版本可能已過時。
-- Repository 內含 SDK、產物、文件、可執行檔與 macOS 解壓縮殘留；它們不一定都是原始碼，也不應全部當成自己的作品。
-- 建議先在隔離環境中只開啟 Android 原始專案，不要直接執行未知的既有 `.exe`。
-- 若重新啟動，先記錄原始工具版本，再逐步升級；一次全部更新通常很難定位問題。
+- Java and Android SDK
+- OpenCV
+- C and C++
+- Caffe / iTracker-based gaze-estimation experiments
+- UDP socket communication
+- Multithreading and thread pools
+- PHP utilities used during early integration tests
 
-## 建議的現代化整理
+## Repository notes
 
-- 保留自行撰寫的 Android、C／C++ 與 PHP 原始碼。
-- 移除可重新下載的 OpenCV SDK、生成文件、build 目錄、壓縮檔與可執行產物。
-- 新增 `third_party/NOTICE.md`，清楚列出 OpenCV 等外部來源與授權。
-- 把可執行的 Android 應用整理成獨立目錄，其他實驗移到 `experiments/`。
-- 加入一段可重現的 demo、系統架構圖、測試影片與已知限制。
+This repository reflects the full development history of the capstone, including Android code, C/C++ prototypes, integration utilities and third-party SDK material used during development. The main value of the project is the end-to-end system integration: camera input, computer-vision processing, network communication and an interactive mobile application.
 
-## 專案限制
+## Key engineering experience
 
-相機式視線估計容易受到光線、頭部姿勢、鏡頭位置、眼鏡與個人差異影響。這個 repository 應視為學術原型與學習紀錄，不應宣稱具有醫療或無障礙產品等級的準確性。
+The project taught me how to divide a computer-vision application into testable components, debug communication between mobile and server-side programs, and manage latency in a near-real-time image-processing workflow. It also strengthened my ability to read research implementations and adapt them to a practical application.
