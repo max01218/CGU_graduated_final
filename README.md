@@ -1,47 +1,43 @@
-# Gaze-Tracking Reading Assistance System
+# 視線追蹤智慧閱讀輔助系統
 
-This repository contains my undergraduate capstone project at Chang Gung University. Our team developed an Android reading assistant that estimates where a user is looking and uses the result to support reading interaction. The project received **Second Place in the Information Application category at IISI 2022**.
+這是我在長庚大學完成的大學畢業專題。我們開發了一套 Android 閱讀輔助系統，透過前置鏡頭估計使用者的注視位置，並將結果應用在閱讀互動上。本專題獲得 **2022 第 27 屆大專校院資訊應用服務創新競賽資訊應用組第二名**。
 
-## What the system does
+## 系統功能
 
-The Android application captures facial and eye-region images through the front camera. The images are processed to estimate the user's gaze position, and the reading interface uses that position to highlight content or provide a visual prompt.
+Android 應用程式會從前置鏡頭擷取臉部與眼睛影像，再經由視線估計流程轉換為螢幕座標。閱讀介面可以根據座標標示內容，或在使用者視線偏離時提供提示。
 
-The complete prototype includes several parts:
+完整原型包含以下部分：
 
-- An Android application for camera capture, reading content and user interaction.
-- Face and eye-region processing using OpenCV and LBP-based detection.
-- Gaze-estimation experiments based on Caffe and iTracker-related research.
-- UDP communication between the mobile application and the processing service.
-- A thread-pool design for handling image transmission and processing without blocking the user interface.
+- Android 相機、閱讀介面與互動功能。
+- 使用 OpenCV 與 LBP 進行臉部及眼睛區域處理。
+- 以 Caffe 與 iTracker 相關研究為基礎的視線估計實驗。
+- Android 與影像處理服務之間的 UDP 通訊。
+- 透過 thread pool 處理影像傳輸與運算，避免阻塞使用者介面。
 
-## My contribution
+## 我的負責內容
 
-I worked on integrating the camera pipeline, gaze-estimation workflow and reading interface. A major part of the project was connecting components written with different technologies and keeping the application responsive while image frames were being transmitted and processed.
+我主要負責相機影像流程、視線估計與閱讀介面的整合。專案最大的挑戰是串接不同語言與執行環境的元件，同時控制影像傳輸與處理延遲，維持 Android 介面的操作流暢度。
 
-## Technical flow
+## 技術流程
 
 ```text
-Front camera
-    → face and eye-region extraction
-    → gaze estimation
-    → screen coordinate
-    → reading highlight or visual reminder
+前置鏡頭
+    → 臉部與眼睛區域擷取
+    → 視線位置估計
+    → 轉換為螢幕座標
+    → 閱讀內容標示或提示
 ```
 
-## Technology
+## 使用技術
 
-- Java and Android SDK
+- Java、Android SDK
 - OpenCV
-- C and C++
-- Caffe / iTracker-based gaze-estimation experiments
-- UDP socket communication
-- Multithreading and thread pools
-- PHP utilities used during early integration tests
+- C、C++
+- Caffe、iTracker 相關視線估計方法
+- UDP Socket
+- Multithreading、Thread Pool
+- PHP 整合測試工具
 
-## Repository notes
+## 專案收穫
 
-This repository reflects the full development history of the capstone, including Android code, C/C++ prototypes, integration utilities and third-party SDK material used during development. The main value of the project is the end-to-end system integration: camera input, computer-vision processing, network communication and an interactive mobile application.
-
-## Key engineering experience
-
-The project taught me how to divide a computer-vision application into testable components, debug communication between mobile and server-side programs, and manage latency in a near-real-time image-processing workflow. It also strengthened my ability to read research implementations and adapt them to a practical application.
+這個專題讓我實際處理行動裝置、電腦視覺、網路通訊與多執行緒之間的系統整合。我也學會如何閱讀研究程式碼、拆分影像處理流程，並逐步定位跨平台通訊與效能問題。
